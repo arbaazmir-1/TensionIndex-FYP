@@ -1,0 +1,177 @@
+{
+  "source_of_truth": "verified reference points read from the cited papers on 2026-10-11 (publisher page, RePEc abstract, open PDF or arXiv); not pooled into ranges because no study shares our label, frequency and test window. The previous file attributed ROC/PR/F1/MAPE ranges to nine papers that do not report them and was withdrawn.",
+  "how_to_read": "Reference points, not targets. Compare designs before numbers: daily vs monthly, label and base rate (PR-AUC chance level equals the base rate), and whether the test period is strictly out of sample.",
+  "chance_levels": {
+    "roc_auc": 0.5,
+    "pr_auc": "equals the base rate: brent ~0.10, wheat ~0.28-0.31, natgas ~0.10-0.22"
+  },
+  "brent": [
+    {
+      "cite": "Zhang & Hamori 2020, Energies 13(10):2440",
+      "doi": "10.3390/en13102440",
+      "freq": "daily WTI",
+      "label": "crash: daily return below the 2.5th percentile of the trailing 1000 days",
+      "base_rate": 0.025,
+      "design": "rolling window, next-day forecast, 6146 test days",
+      "balanced_accuracy": 0.848,
+      "detection_rate": 0.79,
+      "false_alarm_rate": 0.09,
+      "compare": []
+    },
+    {
+      "cite": "Gundu 2026, QuantInsti EPAT project",
+      "url": "https://www.quantinsti.com/articles/market-direction-prediction-machine-learning-epat-project/",
+      "freq": "daily Brent",
+      "label": "next-day direction",
+      "design": "train 2015-2022, test 2022-2025",
+      "roc_auc": 0.52,
+      "accuracy": 0.514,
+      "compare": [
+        {
+          "metric": "roc_auc",
+          "value": 0.52
+        }
+      ]
+    },
+    {
+      "cite": "Lu et al. 2021, Energy Informatics 4:47",
+      "doi": "10.1186/s42162-021-00166-4",
+      "freq": "monthly WTI 2000-2017",
+      "metric": "one-step MAPE",
+      "mape_random_walk": 5.19,
+      "mape_arma": 4.53,
+      "note": "split not stated; the ML rows (0.83%) are not credible",
+      "compare": [
+        {
+          "metric": "arima_mape_h1",
+          "value": 4.53,
+          "lower_is_better": true,
+          "note": "ARMA one-step MAPE, monthly WTI 2000-2017"
+        }
+      ]
+    },
+    {
+      "cite": "Conlon, Cotter & Eyiah-Donkor 2024, Journal of Commodity Markets 33:100378",
+      "doi": "10.1016/j.jcomm.2023.100378",
+      "note": "monthly-average oil prices show out-of-sample predictability and directional accuracy, end-of-month prices do not: the averaging effect behind our month-end features",
+      "compare": []
+    }
+  ],
+  "wheat": [
+    {
+      "cite": "Khan, Ben Abid & Abu Jahed 2026, Discover Artificial Intelligence 6:1425",
+      "doi": "10.1007/s44163-026-01805-z",
+      "freq": "monthly US Farm Products PPI",
+      "label": "next-month absolute change >= 3.73% (training 75th percentile)",
+      "base_rate": 0.146,
+      "design": "chronological, 48-month holdout, 7 events",
+      "roc_auc": 0.652,
+      "roc_auc_ci95": [
+        0.375,
+        0.881
+      ],
+      "precision": 0.25,
+      "recall": 0.857,
+      "f1": 0.387,
+      "compare": [
+        {
+          "metric": "roc_auc",
+          "value": 0.652
+        },
+        {
+          "metric": "f1",
+          "value": 0.387
+        }
+      ]
+    },
+    {
+      "cite": "Zelingher, Makowski & Brunelle 2021, Frontiers in Sustainable Food Systems 5:655206",
+      "doi": "10.3389/fsufs.2021.655206",
+      "freq": "World Bank maize, yearly change",
+      "label": "year-on-year price up vs down",
+      "design": "leave-one-year-out CV (not time-ordered)",
+      "roc_auc_range": [
+        0.7,
+        0.8
+      ],
+      "compare": [
+        {
+          "metric": "roc_auc",
+          "value": 0.8,
+          "note": "upper end of the reported 0.7-0.8"
+        }
+      ]
+    },
+    {
+      "cite": "Dias & Rocha 2019, LNCS 11621:167-182",
+      "doi": "10.1007/978-3-030-24302-9_13",
+      "freq": "monthly HRW wheat",
+      "design": "growing window, 60 out-of-sample months 2012-2017",
+      "h1_mae_pct_arima": 4.34,
+      "h1_mae_pct_naive": 4.54,
+      "h1_trend_accuracy_arima": 0.559,
+      "compare": [
+        {
+          "metric": "arima_mape_h1",
+          "value": 4.34,
+          "lower_is_better": true,
+          "note": "ARIMA one-step relative MAE, HRW wheat 2012-2017"
+        }
+      ]
+    }
+  ],
+  "natgas": [
+    {
+      "cite": "Zhang & Hamori 2020, Energies 13(9):2371",
+      "doi": "10.3390/en13092371",
+      "freq": "daily Henry Hub",
+      "label": "crisis: return below mean - 2 SD of the trailing 1000 days",
+      "base_rate": 0.027,
+      "design": "rolling window, next-day forecast",
+      "roc_auc": "above 0.8 (moving window), 0.67 (expanding window)",
+      "balanced_accuracy": 0.641,
+      "hit_rate": 0.49,
+      "false_alarm_rate": 0.25,
+      "compare": [
+        {
+          "metric": "roc_auc",
+          "value": 0.8,
+          "note": "best reported (moving window); 0.67 with an expanding window like ours"
+        }
+      ]
+    },
+    {
+      "cite": "Castaneda et al. 2021, Journal of Energy Markets 14(4):89-107",
+      "doi": "10.21314/JEM.2021.005",
+      "freq": "daily TTF",
+      "label": "price trend over 10-60 trading days",
+      "roc_auc_max": 0.85,
+      "note": "train/test split not accessible (paywall)",
+      "compare": [
+        {
+          "metric": "roc_auc",
+          "value": 0.85,
+          "note": "best reported"
+        }
+      ]
+    }
+  ],
+  "not_comparable": [
+    {
+      "cite": "Ben Jabeur, Khalfaoui & Ben Arfi 2021, Journal of Environmental Management 298:113511",
+      "roc_auc": 0.996,
+      "why": "random 80/20 split and overlapping 30-day crash labels"
+    },
+    {
+      "cite": "Ghali et al. 2025, arXiv:2508.06497",
+      "roc_auc": 0.94,
+      "why": "64 yearly observations, full-sample scaling and PCA, hindsight-written news summaries"
+    },
+    {
+      "cite": "Xu & Fryzlewicz 2026, arXiv:2609.00402",
+      "roc_auc": 0.918,
+      "why": "detects already-observed event windows; not a forecast"
+    }
+  ],
+  "compare_rule": "A reference is surpassed only on the SAME metric (ROC-AUC vs ROC-AUC, F1 vs F1, one-step MAPE vs one-step MAPE, lower is better); designs differ (frequency, label, base rate, period), so this is a reference comparison, not a ranking. References reporting other metrics carry no comparison."
+}

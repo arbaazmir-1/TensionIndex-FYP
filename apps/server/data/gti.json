@@ -1,0 +1,3174 @@
+{
+  "global": [
+    {
+      "date": "2018-01-01",
+      "gti": 42.65,
+      "conflict_sub": 70.35,
+      "climate_sub": 1.09,
+      "n_countries": 127,
+      "gti_raw": 42.65
+    },
+    {
+      "date": "2018-02-01",
+      "gti": 35.66,
+      "conflict_sub": 59.25,
+      "climate_sub": 0.27,
+      "n_countries": 122,
+      "gti_raw": 35.66
+    },
+    {
+      "date": "2018-03-01",
+      "gti": 47.31,
+      "conflict_sub": 78.7,
+      "climate_sub": 0.22,
+      "n_countries": 126,
+      "gti_raw": 47.31
+    },
+    {
+      "date": "2018-04-01",
+      "gti": 37.81,
+      "conflict_sub": 60.1,
+      "climate_sub": 4.36,
+      "n_countries": 122,
+      "gti_raw": 37.81
+    },
+    {
+      "date": "2018-05-01",
+      "gti": 39.94,
+      "conflict_sub": 66.31,
+      "climate_sub": 0.37,
+      "n_countries": 127,
+      "gti_raw": 39.94
+    },
+    {
+      "date": "2018-06-01",
+      "gti": 50.01,
+      "conflict_sub": 82.14,
+      "climate_sub": 1.82,
+      "n_countries": 125,
+      "gti_raw": 50.01
+    },
+    {
+      "date": "2018-07-01",
+      "gti": 60.68,
+      "conflict_sub": 100.0,
+      "climate_sub": 1.71,
+      "n_countries": 125,
+      "gti_raw": 60.68
+    },
+    {
+      "date": "2018-08-01",
+      "gti": 51.88,
+      "conflict_sub": 81.44,
+      "climate_sub": 7.54,
+      "n_countries": 124,
+      "gti_raw": 51.88
+    },
+    {
+      "date": "2018-09-01",
+      "gti": 45.77,
+      "conflict_sub": 72.5,
+      "climate_sub": 5.68,
+      "n_countries": 123,
+      "gti_raw": 45.77
+    },
+    {
+      "date": "2018-10-01",
+      "gti": 36.21,
+      "conflict_sub": 60.02,
+      "climate_sub": 0.48,
+      "n_countries": 126,
+      "gti_raw": 36.21
+    },
+    {
+      "date": "2018-11-01",
+      "gti": 38.82,
+      "conflict_sub": 64.61,
+      "climate_sub": 0.13,
+      "n_countries": 128,
+      "gti_raw": 38.82
+    },
+    {
+      "date": "2018-12-01",
+      "gti": 30.87,
+      "conflict_sub": 50.86,
+      "climate_sub": 0.87,
+      "n_countries": 127,
+      "gti_raw": 30.87
+    },
+    {
+      "date": "2019-01-01",
+      "gti": 45.1,
+      "conflict_sub": 68.72,
+      "climate_sub": 9.66,
+      "n_countries": 121,
+      "gti_raw": 45.1
+    },
+    {
+      "date": "2019-02-01",
+      "gti": 16.38,
+      "conflict_sub": 26.95,
+      "climate_sub": 0.53,
+      "n_countries": 125,
+      "gti_raw": 16.38
+    },
+    {
+      "date": "2019-03-01",
+      "gti": 31.71,
+      "conflict_sub": 50.2,
+      "climate_sub": 3.98,
+      "n_countries": 120,
+      "gti_raw": 31.71
+    },
+    {
+      "date": "2019-04-01",
+      "gti": 23.39,
+      "conflict_sub": 38.36,
+      "climate_sub": 0.94,
+      "n_countries": 126,
+      "gti_raw": 23.39
+    },
+    {
+      "date": "2019-05-01",
+      "gti": 34.41,
+      "conflict_sub": 53.35,
+      "climate_sub": 6.0,
+      "n_countries": 123,
+      "gti_raw": 34.41
+    },
+    {
+      "date": "2019-06-01",
+      "gti": 36.53,
+      "conflict_sub": 58.29,
+      "climate_sub": 3.9,
+      "n_countries": 130,
+      "gti_raw": 36.53
+    },
+    {
+      "date": "2019-07-01",
+      "gti": 37.46,
+      "conflict_sub": 61.55,
+      "climate_sub": 1.34,
+      "n_countries": 125,
+      "gti_raw": 37.46
+    },
+    {
+      "date": "2019-08-01",
+      "gti": 37.49,
+      "conflict_sub": 62.26,
+      "climate_sub": 0.33,
+      "n_countries": 127,
+      "gti_raw": 37.49
+    },
+    {
+      "date": "2019-09-01",
+      "gti": 24.65,
+      "conflict_sub": 39.74,
+      "climate_sub": 2.0,
+      "n_countries": 126,
+      "gti_raw": 24.65
+    },
+    {
+      "date": "2019-10-01",
+      "gti": 16.27,
+      "conflict_sub": 26.62,
+      "climate_sub": 0.74,
+      "n_countries": 126,
+      "gti_raw": 16.27
+    },
+    {
+      "date": "2019-11-01",
+      "gti": 0.17,
+      "conflict_sub": 0.0,
+      "climate_sub": 0.42,
+      "n_countries": 129,
+      "gti_raw": 0.17
+    },
+    {
+      "date": "2019-12-01",
+      "gti": 2.48,
+      "conflict_sub": 2.67,
+      "climate_sub": 2.21,
+      "n_countries": 128,
+      "gti_raw": 2.48
+    },
+    {
+      "date": "2020-01-01",
+      "gti": 3.43,
+      "conflict_sub": 2.27,
+      "climate_sub": 5.18,
+      "n_countries": 126,
+      "gti_raw": 3.43
+    },
+    {
+      "date": "2020-02-01",
+      "gti": 0.04,
+      "conflict_sub": 0.0,
+      "climate_sub": 0.1,
+      "n_countries": 128,
+      "gti_raw": 0.04
+    },
+    {
+      "date": "2020-03-01",
+      "gti": 0.13,
+      "conflict_sub": 0.0,
+      "climate_sub": 0.32,
+      "n_countries": 133,
+      "gti_raw": 0.13
+    },
+    {
+      "date": "2020-04-01",
+      "gti": 5.01,
+      "conflict_sub": 7.74,
+      "climate_sub": 0.93,
+      "n_countries": 127,
+      "gti_raw": 5.01
+    },
+    {
+      "date": "2020-05-01",
+      "gti": 13.81,
+      "conflict_sub": 17.69,
+      "climate_sub": 7.98,
+      "n_countries": 128,
+      "gti_raw": 13.81
+    },
+    {
+      "date": "2020-06-01",
+      "gti": 8.41,
+      "conflict_sub": 9.84,
+      "climate_sub": 6.26,
+      "n_countries": 130,
+      "gti_raw": 8.41
+    },
+    {
+      "date": "2020-07-01",
+      "gti": 7.72,
+      "conflict_sub": 12.53,
+      "climate_sub": 0.5,
+      "n_countries": 131,
+      "gti_raw": 7.72
+    },
+    {
+      "date": "2020-08-01",
+      "gti": 0.26,
+      "conflict_sub": 0.0,
+      "climate_sub": 0.65,
+      "n_countries": 132,
+      "gti_raw": 0.26
+    },
+    {
+      "date": "2020-09-01",
+      "gti": 0.14,
+      "conflict_sub": 0.0,
+      "climate_sub": 0.35,
+      "n_countries": 127,
+      "gti_raw": 0.14
+    },
+    {
+      "date": "2020-10-01",
+      "gti": 33.61,
+      "conflict_sub": 53.96,
+      "climate_sub": 3.08,
+      "n_countries": 127,
+      "gti_raw": 33.61
+    },
+    {
+      "date": "2020-11-01",
+      "gti": 41.25,
+      "conflict_sub": 66.69,
+      "climate_sub": 3.09,
+      "n_countries": 123,
+      "gti_raw": 41.25
+    },
+    {
+      "date": "2020-12-01",
+      "gti": 12.95,
+      "conflict_sub": 20.27,
+      "climate_sub": 1.97,
+      "n_countries": 127,
+      "gti_raw": 12.95
+    },
+    {
+      "date": "2021-01-01",
+      "gti": 21.56,
+      "conflict_sub": 28.46,
+      "climate_sub": 11.22,
+      "n_countries": 122,
+      "gti_raw": 21.56
+    },
+    {
+      "date": "2021-02-01",
+      "gti": 4.65,
+      "conflict_sub": 7.54,
+      "climate_sub": 0.31,
+      "n_countries": 126,
+      "gti_raw": 4.65
+    },
+    {
+      "date": "2021-03-01",
+      "gti": 23.35,
+      "conflict_sub": 34.81,
+      "climate_sub": 6.15,
+      "n_countries": 130,
+      "gti_raw": 23.35
+    },
+    {
+      "date": "2021-04-01",
+      "gti": 23.53,
+      "conflict_sub": 38.92,
+      "climate_sub": 0.44,
+      "n_countries": 129,
+      "gti_raw": 23.53
+    },
+    {
+      "date": "2021-05-01",
+      "gti": 42.34,
+      "conflict_sub": 68.12,
+      "climate_sub": 3.66,
+      "n_countries": 129,
+      "gti_raw": 42.34
+    },
+    {
+      "date": "2021-06-01",
+      "gti": 59.99,
+      "conflict_sub": 96.42,
+      "climate_sub": 5.35,
+      "n_countries": 129,
+      "gti_raw": 59.99
+    },
+    {
+      "date": "2021-07-01",
+      "gti": 66.22,
+      "conflict_sub": 109.67,
+      "climate_sub": 1.06,
+      "n_countries": 129,
+      "gti_raw": 66.22
+    },
+    {
+      "date": "2021-08-01",
+      "gti": 54.54,
+      "conflict_sub": 90.26,
+      "climate_sub": 0.97,
+      "n_countries": 129,
+      "gti_raw": 54.54
+    },
+    {
+      "date": "2021-09-01",
+      "gti": 5.89,
+      "conflict_sub": 9.51,
+      "climate_sub": 0.45,
+      "n_countries": 127,
+      "gti_raw": 5.89
+    },
+    {
+      "date": "2021-10-01",
+      "gti": 1.77,
+      "conflict_sub": 2.31,
+      "climate_sub": 0.98,
+      "n_countries": 128,
+      "gti_raw": 1.77
+    },
+    {
+      "date": "2021-11-01",
+      "gti": 3.6,
+      "conflict_sub": 5.18,
+      "climate_sub": 1.24,
+      "n_countries": 129,
+      "gti_raw": 3.6
+    },
+    {
+      "date": "2021-12-01",
+      "gti": 6.42,
+      "conflict_sub": 8.51,
+      "climate_sub": 3.3,
+      "n_countries": 126,
+      "gti_raw": 6.42
+    },
+    {
+      "date": "2022-01-01",
+      "gti": 25.27,
+      "conflict_sub": 21.04,
+      "climate_sub": 31.62,
+      "n_countries": 129,
+      "gti_raw": 25.27
+    },
+    {
+      "date": "2022-02-01",
+      "gti": 5.73,
+      "conflict_sub": 9.37,
+      "climate_sub": 0.26,
+      "n_countries": 127,
+      "gti_raw": 5.73
+    },
+    {
+      "date": "2022-03-01",
+      "gti": 46.0,
+      "conflict_sub": 76.51,
+      "climate_sub": 0.23,
+      "n_countries": 132,
+      "gti_raw": 46.0
+    },
+    {
+      "date": "2022-04-01",
+      "gti": 25.94,
+      "conflict_sub": 42.69,
+      "climate_sub": 0.81,
+      "n_countries": 128,
+      "gti_raw": 25.94
+    },
+    {
+      "date": "2022-05-01",
+      "gti": 40.64,
+      "conflict_sub": 65.39,
+      "climate_sub": 3.52,
+      "n_countries": 132,
+      "gti_raw": 40.64
+    },
+    {
+      "date": "2022-06-01",
+      "gti": 36.31,
+      "conflict_sub": 53.1,
+      "climate_sub": 11.13,
+      "n_countries": 129,
+      "gti_raw": 36.31
+    },
+    {
+      "date": "2022-07-01",
+      "gti": 35.6,
+      "conflict_sub": 58.41,
+      "climate_sub": 1.38,
+      "n_countries": 123,
+      "gti_raw": 35.6
+    },
+    {
+      "date": "2022-08-01",
+      "gti": 29.49,
+      "conflict_sub": 48.62,
+      "climate_sub": 0.8,
+      "n_countries": 128,
+      "gti_raw": 29.49
+    },
+    {
+      "date": "2022-09-01",
+      "gti": 31.72,
+      "conflict_sub": 51.56,
+      "climate_sub": 1.97,
+      "n_countries": 129,
+      "gti_raw": 31.72
+    },
+    {
+      "date": "2022-10-01",
+      "gti": 42.2,
+      "conflict_sub": 69.08,
+      "climate_sub": 1.89,
+      "n_countries": 130,
+      "gti_raw": 42.2
+    },
+    {
+      "date": "2022-11-01",
+      "gti": 50.17,
+      "conflict_sub": 83.07,
+      "climate_sub": 0.82,
+      "n_countries": 126,
+      "gti_raw": 50.17
+    },
+    {
+      "date": "2022-12-01",
+      "gti": 30.14,
+      "conflict_sub": 49.93,
+      "climate_sub": 0.46,
+      "n_countries": 130,
+      "gti_raw": 30.14
+    },
+    {
+      "date": "2023-01-01",
+      "gti": 24.42,
+      "conflict_sub": 39.6,
+      "climate_sub": 1.65,
+      "n_countries": 130,
+      "gti_raw": 24.42
+    },
+    {
+      "date": "2023-02-01",
+      "gti": 20.71,
+      "conflict_sub": 29.26,
+      "climate_sub": 7.88,
+      "n_countries": 127,
+      "gti_raw": 20.71
+    },
+    {
+      "date": "2023-03-01",
+      "gti": 20.88,
+      "conflict_sub": 33.99,
+      "climate_sub": 1.2,
+      "n_countries": 130,
+      "gti_raw": 20.88
+    },
+    {
+      "date": "2023-04-01",
+      "gti": 29.15,
+      "conflict_sub": 48.44,
+      "climate_sub": 0.22,
+      "n_countries": 131,
+      "gti_raw": 29.15
+    },
+    {
+      "date": "2023-05-01",
+      "gti": 37.67,
+      "conflict_sub": 61.37,
+      "climate_sub": 2.13,
+      "n_countries": 128,
+      "gti_raw": 37.67
+    },
+    {
+      "date": "2023-06-01",
+      "gti": 43.43,
+      "conflict_sub": 66.31,
+      "climate_sub": 9.11,
+      "n_countries": 127,
+      "gti_raw": 43.43
+    },
+    {
+      "date": "2023-07-01",
+      "gti": 40.54,
+      "conflict_sub": 66.1,
+      "climate_sub": 2.18,
+      "n_countries": 126,
+      "gti_raw": 40.54
+    },
+    {
+      "date": "2023-08-01",
+      "gti": 63.18,
+      "conflict_sub": 104.38,
+      "climate_sub": 1.38,
+      "n_countries": 121,
+      "gti_raw": 63.18
+    },
+    {
+      "date": "2023-09-01",
+      "gti": 48.19,
+      "conflict_sub": 78.79,
+      "climate_sub": 2.3,
+      "n_countries": 126,
+      "gti_raw": 48.19
+    },
+    {
+      "date": "2023-10-01",
+      "gti": 115.88,
+      "conflict_sub": 190.79,
+      "climate_sub": 3.5,
+      "n_countries": 129,
+      "gti_raw": 115.88
+    },
+    {
+      "date": "2023-11-01",
+      "gti": 111.51,
+      "conflict_sub": 185.16,
+      "climate_sub": 1.04,
+      "n_countries": 124,
+      "gti_raw": 111.51
+    },
+    {
+      "date": "2023-12-01",
+      "gti": 108.7,
+      "conflict_sub": 179.42,
+      "climate_sub": 2.63,
+      "n_countries": 122,
+      "gti_raw": 108.7
+    },
+    {
+      "date": "2024-01-01",
+      "gti": 93.07,
+      "conflict_sub": 152.96,
+      "climate_sub": 3.24,
+      "n_countries": 126,
+      "gti_raw": 93.07
+    },
+    {
+      "date": "2024-02-01",
+      "gti": 78.57,
+      "conflict_sub": 128.67,
+      "climate_sub": 3.41,
+      "n_countries": 123,
+      "gti_raw": 78.57
+    },
+    {
+      "date": "2024-03-01",
+      "gti": 78.01,
+      "conflict_sub": 129.4,
+      "climate_sub": 0.92,
+      "n_countries": 127,
+      "gti_raw": 78.01
+    },
+    {
+      "date": "2024-04-01",
+      "gti": 65.01,
+      "conflict_sub": 98.79,
+      "climate_sub": 14.34,
+      "n_countries": 124,
+      "gti_raw": 65.01
+    },
+    {
+      "date": "2024-05-01",
+      "gti": 96.6,
+      "conflict_sub": 157.28,
+      "climate_sub": 5.57,
+      "n_countries": 128,
+      "gti_raw": 96.6
+    },
+    {
+      "date": "2024-06-01",
+      "gti": 105.88,
+      "conflict_sub": 175.27,
+      "climate_sub": 1.79,
+      "n_countries": 127,
+      "gti_raw": 105.88
+    },
+    {
+      "date": "2024-07-01",
+      "gti": 96.07,
+      "conflict_sub": 158.23,
+      "climate_sub": 2.83,
+      "n_countries": 128,
+      "gti_raw": 96.07
+    },
+    {
+      "date": "2024-08-01",
+      "gti": 101.4,
+      "conflict_sub": 164.88,
+      "climate_sub": 6.18,
+      "n_countries": 122,
+      "gti_raw": 101.4
+    },
+    {
+      "date": "2024-09-01",
+      "gti": 89.59,
+      "conflict_sub": 147.03,
+      "climate_sub": 3.44,
+      "n_countries": 122,
+      "gti_raw": 89.59
+    },
+    {
+      "date": "2024-10-01",
+      "gti": 126.6,
+      "conflict_sub": 208.12,
+      "climate_sub": 4.33,
+      "n_countries": 124,
+      "gti_raw": 126.6
+    },
+    {
+      "date": "2024-11-01",
+      "gti": 128.91,
+      "conflict_sub": 212.59,
+      "climate_sub": 3.4,
+      "n_countries": 123,
+      "gti_raw": 128.91
+    },
+    {
+      "date": "2024-12-01",
+      "gti": 133.17,
+      "conflict_sub": 221.76,
+      "climate_sub": 0.28,
+      "n_countries": 122,
+      "gti_raw": 133.17
+    },
+    {
+      "date": "2025-01-01",
+      "gti": 128.65,
+      "conflict_sub": 212.53,
+      "climate_sub": 2.83,
+      "n_countries": 123,
+      "gti_raw": 128.65
+    },
+    {
+      "date": "2025-02-01",
+      "gti": 98.44,
+      "conflict_sub": 163.39,
+      "climate_sub": 1.0,
+      "n_countries": 124,
+      "gti_raw": 98.44
+    },
+    {
+      "date": "2025-03-01",
+      "gti": 126.99,
+      "conflict_sub": 211.02,
+      "climate_sub": 0.95,
+      "n_countries": 126,
+      "gti_raw": 126.99
+    },
+    {
+      "date": "2025-04-01",
+      "gti": 112.68,
+      "conflict_sub": 187.67,
+      "climate_sub": 0.2,
+      "n_countries": 120,
+      "gti_raw": 112.68
+    },
+    {
+      "date": "2025-05-01",
+      "gti": 101.34,
+      "conflict_sub": 168.53,
+      "climate_sub": 0.55,
+      "n_countries": 127,
+      "gti_raw": 101.34
+    },
+    {
+      "date": "2025-06-01",
+      "gti": 106.19,
+      "conflict_sub": 171.99,
+      "climate_sub": 7.49,
+      "n_countries": 128,
+      "gti_raw": 106.19
+    },
+    {
+      "date": "2025-07-01",
+      "gti": 102.93,
+      "conflict_sub": 169.16,
+      "climate_sub": 3.59,
+      "n_countries": 125,
+      "gti_raw": 102.93
+    },
+    {
+      "date": "2025-08-01",
+      "gti": 83.24,
+      "conflict_sub": 137.95,
+      "climate_sub": 1.19,
+      "n_countries": 127,
+      "gti_raw": 83.24
+    },
+    {
+      "date": "2025-09-01",
+      "gti": 79.88,
+      "conflict_sub": 131.09,
+      "climate_sub": 3.07,
+      "n_countries": 123,
+      "gti_raw": 79.88
+    },
+    {
+      "date": "2025-10-01",
+      "gti": 86.59,
+      "conflict_sub": 141.82,
+      "climate_sub": 3.75,
+      "n_countries": 124,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 86.59
+    },
+    {
+      "date": "2025-11-01",
+      "gti": 69.92,
+      "conflict_sub": 111.51,
+      "climate_sub": 7.53,
+      "n_countries": 124,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 69.92
+    },
+    {
+      "date": "2025-12-01",
+      "gti": 83.76,
+      "conflict_sub": 139.37,
+      "climate_sub": 0.35,
+      "n_countries": 124,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 83.76
+    },
+    {
+      "date": "2026-01-01",
+      "gti": 114.22,
+      "conflict_sub": 189.76,
+      "climate_sub": 0.9,
+      "n_countries": 124,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 114.22
+    },
+    {
+      "date": "2026-02-01",
+      "gti": 60.52,
+      "conflict_sub": 100.65,
+      "climate_sub": 0.33,
+      "n_countries": 124,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 60.52
+    },
+    {
+      "date": "2026-03-01",
+      "gti": 87.21,
+      "conflict_sub": 145.25,
+      "climate_sub": 0.15,
+      "n_countries": 124,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 87.21
+    },
+    {
+      "date": "2026-04-01",
+      "gti": 61.91,
+      "conflict_sub": 102.7,
+      "climate_sub": 0.72,
+      "n_countries": 124,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 61.91
+    },
+    {
+      "date": "2026-05-01",
+      "gti": 59.72,
+      "conflict_sub": 99.53,
+      "climate_sub": 0.0,
+      "n_countries": 124,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 59.72
+    },
+    {
+      "date": "2026-06-01",
+      "gti": 39.24,
+      "conflict_sub": 65.4,
+      "climate_sub": 0.0,
+      "n_countries": 124,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 39.24
+    },
+    {
+      "date": "2026-07-01",
+      "gti": 40.75,
+      "conflict_sub": 67.92,
+      "climate_sub": 0.0,
+      "n_countries": 124,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 40.75
+    },
+    {
+      "date": "2026-08-01",
+      "gti": 38.27,
+      "conflict_sub": 63.79,
+      "climate_sub": 0.0,
+      "n_countries": 124,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 38.27
+    },
+    {
+      "date": "2026-09-01",
+      "gti": 57.65,
+      "conflict_sub": 96.08,
+      "climate_sub": 0.0,
+      "n_countries": 124,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 57.65
+    }
+  ],
+  "africa_long_run": [
+    {
+      "date": "2003-01-01",
+      "gti": 18.25,
+      "conflict_sub": 18.07,
+      "climate_sub": 18.51,
+      "n_countries": 24,
+      "gti_raw": 18.25
+    },
+    {
+      "date": "2003-02-01",
+      "gti": 13.36,
+      "conflict_sub": 22.09,
+      "climate_sub": 0.27,
+      "n_countries": 28,
+      "gti_raw": 13.36
+    },
+    {
+      "date": "2003-03-01",
+      "gti": 15.17,
+      "conflict_sub": 24.95,
+      "climate_sub": 0.49,
+      "n_countries": 31,
+      "gti_raw": 15.17
+    },
+    {
+      "date": "2003-04-01",
+      "gti": 16.13,
+      "conflict_sub": 26.7,
+      "climate_sub": 0.27,
+      "n_countries": 28,
+      "gti_raw": 16.13
+    },
+    {
+      "date": "2003-05-01",
+      "gti": 23.1,
+      "conflict_sub": 37.36,
+      "climate_sub": 1.72,
+      "n_countries": 26,
+      "gti_raw": 23.1
+    },
+    {
+      "date": "2003-06-01",
+      "gti": 41.36,
+      "conflict_sub": 38.07,
+      "climate_sub": 46.29,
+      "n_countries": 26,
+      "gti_raw": 41.36
+    },
+    {
+      "date": "2003-07-01",
+      "gti": 39.23,
+      "conflict_sub": 62.07,
+      "climate_sub": 4.97,
+      "n_countries": 28,
+      "gti_raw": 39.23
+    },
+    {
+      "date": "2003-08-01",
+      "gti": 30.74,
+      "conflict_sub": 50.05,
+      "climate_sub": 1.78,
+      "n_countries": 31,
+      "gti_raw": 30.74
+    },
+    {
+      "date": "2003-09-01",
+      "gti": 18.08,
+      "conflict_sub": 30.03,
+      "climate_sub": 0.15,
+      "n_countries": 23,
+      "gti_raw": 18.08
+    },
+    {
+      "date": "2003-10-01",
+      "gti": 13.0,
+      "conflict_sub": 21.57,
+      "climate_sub": 0.14,
+      "n_countries": 26,
+      "gti_raw": 13.0
+    },
+    {
+      "date": "2003-11-01",
+      "gti": 22.21,
+      "conflict_sub": 36.54,
+      "climate_sub": 0.72,
+      "n_countries": 20,
+      "gti_raw": 22.21
+    },
+    {
+      "date": "2003-12-01",
+      "gti": 30.05,
+      "conflict_sub": 49.81,
+      "climate_sub": 0.42,
+      "n_countries": 23,
+      "gti_raw": 30.05
+    },
+    {
+      "date": "2004-01-01",
+      "gti": 61.88,
+      "conflict_sub": 100.0,
+      "climate_sub": 4.71,
+      "n_countries": 25,
+      "gti_raw": 61.88
+    },
+    {
+      "date": "2004-02-01",
+      "gti": 28.93,
+      "conflict_sub": 48.15,
+      "climate_sub": 0.08,
+      "n_countries": 28,
+      "gti_raw": 28.93
+    },
+    {
+      "date": "2004-03-01",
+      "gti": 27.81,
+      "conflict_sub": 46.08,
+      "climate_sub": 0.4,
+      "n_countries": 28,
+      "gti_raw": 27.81
+    },
+    {
+      "date": "2004-04-01",
+      "gti": 14.37,
+      "conflict_sub": 23.85,
+      "climate_sub": 0.15,
+      "n_countries": 27,
+      "gti_raw": 14.37
+    },
+    {
+      "date": "2004-05-01",
+      "gti": 43.14,
+      "conflict_sub": 71.88,
+      "climate_sub": 0.01,
+      "n_countries": 23,
+      "gti_raw": 43.14
+    },
+    {
+      "date": "2004-06-01",
+      "gti": 33.75,
+      "conflict_sub": 41.74,
+      "climate_sub": 21.76,
+      "n_countries": 22,
+      "gti_raw": 33.75
+    },
+    {
+      "date": "2004-07-01",
+      "gti": 31.8,
+      "conflict_sub": 45.48,
+      "climate_sub": 11.27,
+      "n_countries": 24,
+      "gti_raw": 31.8
+    },
+    {
+      "date": "2004-08-01",
+      "gti": 13.72,
+      "conflict_sub": 20.62,
+      "climate_sub": 3.37,
+      "n_countries": 25,
+      "gti_raw": 13.72
+    },
+    {
+      "date": "2004-09-01",
+      "gti": 11.8,
+      "conflict_sub": 16.74,
+      "climate_sub": 4.39,
+      "n_countries": 22,
+      "gti_raw": 11.8
+    },
+    {
+      "date": "2004-10-01",
+      "gti": 4.12,
+      "conflict_sub": 6.62,
+      "climate_sub": 0.35,
+      "n_countries": 25,
+      "gti_raw": 4.12
+    },
+    {
+      "date": "2004-11-01",
+      "gti": 6.62,
+      "conflict_sub": 10.58,
+      "climate_sub": 0.7,
+      "n_countries": 29,
+      "gti_raw": 6.62
+    },
+    {
+      "date": "2004-12-01",
+      "gti": 5.35,
+      "conflict_sub": 8.37,
+      "climate_sub": 0.82,
+      "n_countries": 22,
+      "gti_raw": 5.35
+    },
+    {
+      "date": "2005-01-01",
+      "gti": 6.67,
+      "conflict_sub": 10.34,
+      "climate_sub": 1.16,
+      "n_countries": 24,
+      "gti_raw": 6.67
+    },
+    {
+      "date": "2005-02-01",
+      "gti": 4.18,
+      "conflict_sub": 5.55,
+      "climate_sub": 2.13,
+      "n_countries": 22,
+      "gti_raw": 4.18
+    },
+    {
+      "date": "2005-03-01",
+      "gti": 4.13,
+      "conflict_sub": 5.12,
+      "climate_sub": 2.64,
+      "n_countries": 28,
+      "gti_raw": 4.13
+    },
+    {
+      "date": "2005-04-01",
+      "gti": 11.82,
+      "conflict_sub": 19.41,
+      "climate_sub": 0.44,
+      "n_countries": 23,
+      "gti_raw": 11.82
+    },
+    {
+      "date": "2005-05-01",
+      "gti": 3.45,
+      "conflict_sub": 5.38,
+      "climate_sub": 0.55,
+      "n_countries": 28,
+      "gti_raw": 3.45
+    },
+    {
+      "date": "2005-06-01",
+      "gti": 10.97,
+      "conflict_sub": 12.01,
+      "climate_sub": 9.4,
+      "n_countries": 26,
+      "gti_raw": 10.97
+    },
+    {
+      "date": "2005-07-01",
+      "gti": 16.08,
+      "conflict_sub": 18.9,
+      "climate_sub": 11.84,
+      "n_countries": 26,
+      "gti_raw": 16.08
+    },
+    {
+      "date": "2005-08-01",
+      "gti": 7.23,
+      "conflict_sub": 11.68,
+      "climate_sub": 0.54,
+      "n_countries": 25,
+      "gti_raw": 7.23
+    },
+    {
+      "date": "2005-09-01",
+      "gti": 13.39,
+      "conflict_sub": 15.7,
+      "climate_sub": 9.92,
+      "n_countries": 19,
+      "gti_raw": 13.39
+    },
+    {
+      "date": "2005-10-01",
+      "gti": 9.39,
+      "conflict_sub": 11.44,
+      "climate_sub": 6.31,
+      "n_countries": 26,
+      "gti_raw": 9.39
+    },
+    {
+      "date": "2005-11-01",
+      "gti": 4.69,
+      "conflict_sub": 6.95,
+      "climate_sub": 1.29,
+      "n_countries": 24,
+      "gti_raw": 4.69
+    },
+    {
+      "date": "2005-12-01",
+      "gti": 4.85,
+      "conflict_sub": 7.29,
+      "climate_sub": 1.2,
+      "n_countries": 27,
+      "gti_raw": 4.85
+    },
+    {
+      "date": "2006-01-01",
+      "gti": 6.23,
+      "conflict_sub": 9.4,
+      "climate_sub": 1.48,
+      "n_countries": 21,
+      "gti_raw": 6.23
+    },
+    {
+      "date": "2006-02-01",
+      "gti": 1.95,
+      "conflict_sub": 3.22,
+      "climate_sub": 0.05,
+      "n_countries": 25,
+      "gti_raw": 1.95
+    },
+    {
+      "date": "2006-03-01",
+      "gti": 6.79,
+      "conflict_sub": 11.25,
+      "climate_sub": 0.09,
+      "n_countries": 24,
+      "gti_raw": 6.79
+    },
+    {
+      "date": "2006-04-01",
+      "gti": 8.56,
+      "conflict_sub": 14.23,
+      "climate_sub": 0.05,
+      "n_countries": 24,
+      "gti_raw": 8.56
+    },
+    {
+      "date": "2006-05-01",
+      "gti": 11.47,
+      "conflict_sub": 13.82,
+      "climate_sub": 7.93,
+      "n_countries": 23,
+      "gti_raw": 11.47
+    },
+    {
+      "date": "2006-06-01",
+      "gti": 9.73,
+      "conflict_sub": 13.52,
+      "climate_sub": 4.05,
+      "n_countries": 29,
+      "gti_raw": 9.73
+    },
+    {
+      "date": "2006-07-01",
+      "gti": 10.4,
+      "conflict_sub": 8.46,
+      "climate_sub": 13.31,
+      "n_countries": 25,
+      "gti_raw": 10.4
+    },
+    {
+      "date": "2006-08-01",
+      "gti": 3.67,
+      "conflict_sub": 1.92,
+      "climate_sub": 6.29,
+      "n_countries": 28,
+      "gti_raw": 3.67
+    },
+    {
+      "date": "2006-09-01",
+      "gti": 0.67,
+      "conflict_sub": 0.0,
+      "climate_sub": 1.67,
+      "n_countries": 23,
+      "gti_raw": 0.67
+    },
+    {
+      "date": "2006-10-01",
+      "gti": 5.67,
+      "conflict_sub": 8.97,
+      "climate_sub": 0.73,
+      "n_countries": 24,
+      "gti_raw": 5.67
+    },
+    {
+      "date": "2006-11-01",
+      "gti": 10.93,
+      "conflict_sub": 17.48,
+      "climate_sub": 1.12,
+      "n_countries": 27,
+      "gti_raw": 10.93
+    },
+    {
+      "date": "2006-12-01",
+      "gti": 9.47,
+      "conflict_sub": 15.52,
+      "climate_sub": 0.41,
+      "n_countries": 27,
+      "gti_raw": 9.47
+    },
+    {
+      "date": "2007-01-01",
+      "gti": 8.89,
+      "conflict_sub": 13.75,
+      "climate_sub": 1.6,
+      "n_countries": 26,
+      "gti_raw": 8.89
+    },
+    {
+      "date": "2007-02-01",
+      "gti": 6.02,
+      "conflict_sub": 10.02,
+      "climate_sub": 0.02,
+      "n_countries": 27,
+      "gti_raw": 6.02
+    },
+    {
+      "date": "2007-03-01",
+      "gti": 7.8,
+      "conflict_sub": 12.63,
+      "climate_sub": 0.56,
+      "n_countries": 27,
+      "gti_raw": 7.8
+    },
+    {
+      "date": "2007-04-01",
+      "gti": 10.36,
+      "conflict_sub": 16.92,
+      "climate_sub": 0.53,
+      "n_countries": 24,
+      "gti_raw": 10.36
+    },
+    {
+      "date": "2007-05-01",
+      "gti": 6.72,
+      "conflict_sub": 10.69,
+      "climate_sub": 0.76,
+      "n_countries": 25,
+      "gti_raw": 6.72
+    },
+    {
+      "date": "2007-06-01",
+      "gti": 17.84,
+      "conflict_sub": 8.36,
+      "climate_sub": 32.05,
+      "n_countries": 22,
+      "gti_raw": 17.84
+    },
+    {
+      "date": "2007-07-01",
+      "gti": 19.68,
+      "conflict_sub": 23.06,
+      "climate_sub": 14.61,
+      "n_countries": 24,
+      "gti_raw": 19.68
+    },
+    {
+      "date": "2007-08-01",
+      "gti": 11.84,
+      "conflict_sub": 16.36,
+      "climate_sub": 5.07,
+      "n_countries": 22,
+      "gti_raw": 11.84
+    },
+    {
+      "date": "2007-09-01",
+      "gti": 9.56,
+      "conflict_sub": 14.18,
+      "climate_sub": 2.64,
+      "n_countries": 23,
+      "gti_raw": 9.56
+    },
+    {
+      "date": "2007-10-01",
+      "gti": 9.76,
+      "conflict_sub": 15.09,
+      "climate_sub": 1.77,
+      "n_countries": 27,
+      "gti_raw": 9.76
+    },
+    {
+      "date": "2007-11-01",
+      "gti": 6.71,
+      "conflict_sub": 9.21,
+      "climate_sub": 2.97,
+      "n_countries": 25,
+      "gti_raw": 6.71
+    },
+    {
+      "date": "2007-12-01",
+      "gti": 11.67,
+      "conflict_sub": 19.21,
+      "climate_sub": 0.36,
+      "n_countries": 27,
+      "gti_raw": 11.67
+    },
+    {
+      "date": "2008-01-01",
+      "gti": 18.11,
+      "conflict_sub": 13.3,
+      "climate_sub": 25.34,
+      "n_countries": 28,
+      "gti_raw": 18.11
+    },
+    {
+      "date": "2008-02-01",
+      "gti": 11.98,
+      "conflict_sub": 19.6,
+      "climate_sub": 0.56,
+      "n_countries": 23,
+      "gti_raw": 11.98
+    },
+    {
+      "date": "2008-03-01",
+      "gti": 4.56,
+      "conflict_sub": 7.49,
+      "climate_sub": 0.18,
+      "n_countries": 29,
+      "gti_raw": 4.56
+    },
+    {
+      "date": "2008-04-01",
+      "gti": 6.45,
+      "conflict_sub": 8.72,
+      "climate_sub": 3.05,
+      "n_countries": 29,
+      "gti_raw": 6.45
+    },
+    {
+      "date": "2008-05-01",
+      "gti": 17.19,
+      "conflict_sub": 17.02,
+      "climate_sub": 17.46,
+      "n_countries": 30,
+      "gti_raw": 17.19
+    },
+    {
+      "date": "2008-06-01",
+      "gti": 8.85,
+      "conflict_sub": 9.67,
+      "climate_sub": 7.61,
+      "n_countries": 32,
+      "gti_raw": 8.85
+    },
+    {
+      "date": "2008-07-01",
+      "gti": 7.49,
+      "conflict_sub": 10.55,
+      "climate_sub": 2.9,
+      "n_countries": 30,
+      "gti_raw": 7.49
+    },
+    {
+      "date": "2008-08-01",
+      "gti": 9.89,
+      "conflict_sub": 14.92,
+      "climate_sub": 2.34,
+      "n_countries": 27,
+      "gti_raw": 9.89
+    },
+    {
+      "date": "2008-09-01",
+      "gti": 8.78,
+      "conflict_sub": 13.09,
+      "climate_sub": 2.32,
+      "n_countries": 24,
+      "gti_raw": 8.78
+    },
+    {
+      "date": "2008-10-01",
+      "gti": 7.95,
+      "conflict_sub": 12.33,
+      "climate_sub": 1.37,
+      "n_countries": 28,
+      "gti_raw": 7.95
+    },
+    {
+      "date": "2008-11-01",
+      "gti": 10.25,
+      "conflict_sub": 15.55,
+      "climate_sub": 2.3,
+      "n_countries": 30,
+      "gti_raw": 10.25
+    },
+    {
+      "date": "2008-12-01",
+      "gti": 20.06,
+      "conflict_sub": 33.27,
+      "climate_sub": 0.25,
+      "n_countries": 29,
+      "gti_raw": 20.06
+    },
+    {
+      "date": "2009-01-01",
+      "gti": 16.44,
+      "conflict_sub": 24.52,
+      "climate_sub": 4.32,
+      "n_countries": 31,
+      "gti_raw": 16.44
+    },
+    {
+      "date": "2009-02-01",
+      "gti": 14.23,
+      "conflict_sub": 23.59,
+      "climate_sub": 0.19,
+      "n_countries": 28,
+      "gti_raw": 14.23
+    },
+    {
+      "date": "2009-03-01",
+      "gti": 8.4,
+      "conflict_sub": 13.39,
+      "climate_sub": 0.9,
+      "n_countries": 29,
+      "gti_raw": 8.4
+    },
+    {
+      "date": "2009-04-01",
+      "gti": 9.95,
+      "conflict_sub": 15.14,
+      "climate_sub": 2.15,
+      "n_countries": 26,
+      "gti_raw": 9.95
+    },
+    {
+      "date": "2009-05-01",
+      "gti": 24.4,
+      "conflict_sub": 38.78,
+      "climate_sub": 2.84,
+      "n_countries": 27,
+      "gti_raw": 24.4
+    },
+    {
+      "date": "2009-06-01",
+      "gti": 8.74,
+      "conflict_sub": 14.5,
+      "climate_sub": 0.09,
+      "n_countries": 31,
+      "gti_raw": 8.74
+    },
+    {
+      "date": "2009-07-01",
+      "gti": 22.65,
+      "conflict_sub": 29.15,
+      "climate_sub": 12.91,
+      "n_countries": 29,
+      "gti_raw": 22.65
+    },
+    {
+      "date": "2009-08-01",
+      "gti": 12.47,
+      "conflict_sub": 17.95,
+      "climate_sub": 4.26,
+      "n_countries": 28,
+      "gti_raw": 12.47
+    },
+    {
+      "date": "2009-09-01",
+      "gti": 20.74,
+      "conflict_sub": 28.76,
+      "climate_sub": 8.7,
+      "n_countries": 31,
+      "gti_raw": 20.74
+    },
+    {
+      "date": "2009-10-01",
+      "gti": 17.05,
+      "conflict_sub": 16.29,
+      "climate_sub": 18.19,
+      "n_countries": 28,
+      "gti_raw": 17.05
+    },
+    {
+      "date": "2009-11-01",
+      "gti": 14.3,
+      "conflict_sub": 21.24,
+      "climate_sub": 3.89,
+      "n_countries": 28,
+      "gti_raw": 14.3
+    },
+    {
+      "date": "2009-12-01",
+      "gti": 11.81,
+      "conflict_sub": 18.88,
+      "climate_sub": 1.2,
+      "n_countries": 28,
+      "gti_raw": 11.81
+    },
+    {
+      "date": "2010-01-01",
+      "gti": 22.05,
+      "conflict_sub": 35.34,
+      "climate_sub": 2.12,
+      "n_countries": 27,
+      "gti_raw": 22.05
+    },
+    {
+      "date": "2010-02-01",
+      "gti": 12.25,
+      "conflict_sub": 18.96,
+      "climate_sub": 2.18,
+      "n_countries": 32,
+      "gti_raw": 12.25
+    },
+    {
+      "date": "2010-03-01",
+      "gti": 12.68,
+      "conflict_sub": 19.61,
+      "climate_sub": 2.28,
+      "n_countries": 33,
+      "gti_raw": 12.68
+    },
+    {
+      "date": "2010-04-01",
+      "gti": 13.68,
+      "conflict_sub": 22.08,
+      "climate_sub": 1.09,
+      "n_countries": 34,
+      "gti_raw": 13.68
+    },
+    {
+      "date": "2010-05-01",
+      "gti": 27.23,
+      "conflict_sub": 17.75,
+      "climate_sub": 41.46,
+      "n_countries": 27,
+      "gti_raw": 27.23
+    },
+    {
+      "date": "2010-06-01",
+      "gti": 8.74,
+      "conflict_sub": 13.06,
+      "climate_sub": 2.26,
+      "n_countries": 30,
+      "gti_raw": 8.74
+    },
+    {
+      "date": "2010-07-01",
+      "gti": 9.95,
+      "conflict_sub": 12.1,
+      "climate_sub": 6.72,
+      "n_countries": 24,
+      "gti_raw": 9.95
+    },
+    {
+      "date": "2010-08-01",
+      "gti": 6.86,
+      "conflict_sub": 11.2,
+      "climate_sub": 0.34,
+      "n_countries": 24,
+      "gti_raw": 6.86
+    },
+    {
+      "date": "2010-09-01",
+      "gti": 8.63,
+      "conflict_sub": 12.84,
+      "climate_sub": 2.31,
+      "n_countries": 30,
+      "gti_raw": 8.63
+    },
+    {
+      "date": "2010-10-01",
+      "gti": 7.17,
+      "conflict_sub": 8.65,
+      "climate_sub": 4.96,
+      "n_countries": 28,
+      "gti_raw": 7.17
+    },
+    {
+      "date": "2010-11-01",
+      "gti": 6.65,
+      "conflict_sub": 10.9,
+      "climate_sub": 0.29,
+      "n_countries": 29,
+      "gti_raw": 6.65
+    },
+    {
+      "date": "2010-12-01",
+      "gti": 11.18,
+      "conflict_sub": 11.26,
+      "climate_sub": 11.07,
+      "n_countries": 25,
+      "gti_raw": 11.18
+    },
+    {
+      "date": "2011-01-01",
+      "gti": 16.69,
+      "conflict_sub": 22.07,
+      "climate_sub": 8.62,
+      "n_countries": 30,
+      "gti_raw": 16.69
+    },
+    {
+      "date": "2011-02-01",
+      "gti": 19.99,
+      "conflict_sub": 33.14,
+      "climate_sub": 0.26,
+      "n_countries": 30,
+      "gti_raw": 19.99
+    },
+    {
+      "date": "2011-03-01",
+      "gti": 19.68,
+      "conflict_sub": 32.29,
+      "climate_sub": 0.77,
+      "n_countries": 36,
+      "gti_raw": 19.68
+    },
+    {
+      "date": "2011-04-01",
+      "gti": 30.65,
+      "conflict_sub": 46.53,
+      "climate_sub": 6.84,
+      "n_countries": 33,
+      "gti_raw": 30.65
+    },
+    {
+      "date": "2011-05-01",
+      "gti": 23.43,
+      "conflict_sub": 38.68,
+      "climate_sub": 0.55,
+      "n_countries": 30,
+      "gti_raw": 23.43
+    },
+    {
+      "date": "2011-06-01",
+      "gti": 29.82,
+      "conflict_sub": 35.78,
+      "climate_sub": 20.88,
+      "n_countries": 27,
+      "gti_raw": 29.82
+    },
+    {
+      "date": "2011-07-01",
+      "gti": 9.3,
+      "conflict_sub": 14.52,
+      "climate_sub": 1.48,
+      "n_countries": 34,
+      "gti_raw": 9.3
+    },
+    {
+      "date": "2011-08-01",
+      "gti": 15.05,
+      "conflict_sub": 18.41,
+      "climate_sub": 10.01,
+      "n_countries": 33,
+      "gti_raw": 15.05
+    },
+    {
+      "date": "2011-09-01",
+      "gti": 14.37,
+      "conflict_sub": 16.91,
+      "climate_sub": 10.57,
+      "n_countries": 39,
+      "gti_raw": 14.37
+    },
+    {
+      "date": "2011-10-01",
+      "gti": 15.61,
+      "conflict_sub": 25.47,
+      "climate_sub": 0.82,
+      "n_countries": 24,
+      "gti_raw": 15.61
+    },
+    {
+      "date": "2011-11-01",
+      "gti": 5.6,
+      "conflict_sub": 9.29,
+      "climate_sub": 0.06,
+      "n_countries": 34,
+      "gti_raw": 5.6
+    },
+    {
+      "date": "2011-12-01",
+      "gti": 5.82,
+      "conflict_sub": 8.34,
+      "climate_sub": 2.05,
+      "n_countries": 33,
+      "gti_raw": 5.82
+    },
+    {
+      "date": "2012-01-01",
+      "gti": 7.87,
+      "conflict_sub": 10.91,
+      "climate_sub": 3.32,
+      "n_countries": 29,
+      "gti_raw": 7.87
+    },
+    {
+      "date": "2012-02-01",
+      "gti": 7.77,
+      "conflict_sub": 12.79,
+      "climate_sub": 0.25,
+      "n_countries": 27,
+      "gti_raw": 7.77
+    },
+    {
+      "date": "2012-03-01",
+      "gti": 6.32,
+      "conflict_sub": 10.05,
+      "climate_sub": 0.71,
+      "n_countries": 36,
+      "gti_raw": 6.32
+    },
+    {
+      "date": "2012-04-01",
+      "gti": 9.51,
+      "conflict_sub": 10.13,
+      "climate_sub": 8.58,
+      "n_countries": 33,
+      "gti_raw": 9.51
+    },
+    {
+      "date": "2012-05-01",
+      "gti": 7.67,
+      "conflict_sub": 11.87,
+      "climate_sub": 1.38,
+      "n_countries": 36,
+      "gti_raw": 7.67
+    },
+    {
+      "date": "2012-06-01",
+      "gti": 10.61,
+      "conflict_sub": 12.31,
+      "climate_sub": 8.06,
+      "n_countries": 39,
+      "gti_raw": 10.61
+    },
+    {
+      "date": "2012-07-01",
+      "gti": 11.29,
+      "conflict_sub": 16.59,
+      "climate_sub": 3.33,
+      "n_countries": 33,
+      "gti_raw": 11.29
+    },
+    {
+      "date": "2012-08-01",
+      "gti": 12.28,
+      "conflict_sub": 15.96,
+      "climate_sub": 6.75,
+      "n_countries": 36,
+      "gti_raw": 12.28
+    },
+    {
+      "date": "2012-09-01",
+      "gti": 11.35,
+      "conflict_sub": 18.23,
+      "climate_sub": 1.03,
+      "n_countries": 40,
+      "gti_raw": 11.35
+    },
+    {
+      "date": "2012-10-01",
+      "gti": 9.22,
+      "conflict_sub": 15.11,
+      "climate_sub": 0.4,
+      "n_countries": 39,
+      "gti_raw": 9.22
+    },
+    {
+      "date": "2012-11-01",
+      "gti": 12.34,
+      "conflict_sub": 20.3,
+      "climate_sub": 0.4,
+      "n_countries": 32,
+      "gti_raw": 12.34
+    },
+    {
+      "date": "2012-12-01",
+      "gti": 12.79,
+      "conflict_sub": 19.93,
+      "climate_sub": 2.08,
+      "n_countries": 34,
+      "gti_raw": 12.79
+    },
+    {
+      "date": "2013-01-01",
+      "gti": 15.27,
+      "conflict_sub": 23.0,
+      "climate_sub": 3.67,
+      "n_countries": 36,
+      "gti_raw": 15.27
+    },
+    {
+      "date": "2013-02-01",
+      "gti": 12.43,
+      "conflict_sub": 20.59,
+      "climate_sub": 0.17,
+      "n_countries": 37,
+      "gti_raw": 12.43
+    },
+    {
+      "date": "2013-03-01",
+      "gti": 15.11,
+      "conflict_sub": 24.81,
+      "climate_sub": 0.57,
+      "n_countries": 39,
+      "gti_raw": 15.11
+    },
+    {
+      "date": "2013-04-01",
+      "gti": 13.02,
+      "conflict_sub": 21.11,
+      "climate_sub": 0.89,
+      "n_countries": 36,
+      "gti_raw": 13.02
+    },
+    {
+      "date": "2013-05-01",
+      "gti": 17.88,
+      "conflict_sub": 29.01,
+      "climate_sub": 1.19,
+      "n_countries": 39,
+      "gti_raw": 17.88
+    },
+    {
+      "date": "2013-06-01",
+      "gti": 15.95,
+      "conflict_sub": 25.8,
+      "climate_sub": 1.18,
+      "n_countries": 33,
+      "gti_raw": 15.95
+    },
+    {
+      "date": "2013-07-01",
+      "gti": 19.57,
+      "conflict_sub": 31.33,
+      "climate_sub": 1.94,
+      "n_countries": 38,
+      "gti_raw": 19.57
+    },
+    {
+      "date": "2013-08-01",
+      "gti": 30.34,
+      "conflict_sub": 47.33,
+      "climate_sub": 4.87,
+      "n_countries": 34,
+      "gti_raw": 30.34
+    },
+    {
+      "date": "2013-09-01",
+      "gti": 23.59,
+      "conflict_sub": 37.5,
+      "climate_sub": 2.73,
+      "n_countries": 36,
+      "gti_raw": 23.59
+    },
+    {
+      "date": "2013-10-01",
+      "gti": 20.4,
+      "conflict_sub": 30.2,
+      "climate_sub": 5.7,
+      "n_countries": 34,
+      "gti_raw": 20.4
+    },
+    {
+      "date": "2013-11-01",
+      "gti": 18.29,
+      "conflict_sub": 26.83,
+      "climate_sub": 5.48,
+      "n_countries": 41,
+      "gti_raw": 18.29
+    },
+    {
+      "date": "2013-12-01",
+      "gti": 21.96,
+      "conflict_sub": 36.12,
+      "climate_sub": 0.73,
+      "n_countries": 41,
+      "gti_raw": 21.96
+    },
+    {
+      "date": "2014-01-01",
+      "gti": 28.65,
+      "conflict_sub": 40.94,
+      "climate_sub": 10.2,
+      "n_countries": 36,
+      "gti_raw": 28.65
+    },
+    {
+      "date": "2014-02-01",
+      "gti": 21.14,
+      "conflict_sub": 35.11,
+      "climate_sub": 0.19,
+      "n_countries": 38,
+      "gti_raw": 21.14
+    },
+    {
+      "date": "2014-03-01",
+      "gti": 27.16,
+      "conflict_sub": 44.7,
+      "climate_sub": 0.85,
+      "n_countries": 39,
+      "gti_raw": 27.16
+    },
+    {
+      "date": "2014-04-01",
+      "gti": 21.41,
+      "conflict_sub": 35.09,
+      "climate_sub": 0.9,
+      "n_countries": 36,
+      "gti_raw": 21.41
+    },
+    {
+      "date": "2014-05-01",
+      "gti": 25.49,
+      "conflict_sub": 40.28,
+      "climate_sub": 3.31,
+      "n_countries": 41,
+      "gti_raw": 25.49
+    },
+    {
+      "date": "2014-06-01",
+      "gti": 33.37,
+      "conflict_sub": 52.05,
+      "climate_sub": 5.35,
+      "n_countries": 34,
+      "gti_raw": 33.37
+    },
+    {
+      "date": "2014-07-01",
+      "gti": 27.68,
+      "conflict_sub": 42.89,
+      "climate_sub": 4.85,
+      "n_countries": 36,
+      "gti_raw": 27.68
+    },
+    {
+      "date": "2014-08-01",
+      "gti": 27.25,
+      "conflict_sub": 37.82,
+      "climate_sub": 11.39,
+      "n_countries": 33,
+      "gti_raw": 27.25
+    },
+    {
+      "date": "2014-09-01",
+      "gti": 24.93,
+      "conflict_sub": 39.76,
+      "climate_sub": 2.68,
+      "n_countries": 36,
+      "gti_raw": 24.93
+    },
+    {
+      "date": "2014-10-01",
+      "gti": 27.03,
+      "conflict_sub": 44.72,
+      "climate_sub": 0.49,
+      "n_countries": 39,
+      "gti_raw": 27.03
+    },
+    {
+      "date": "2014-11-01",
+      "gti": 23.8,
+      "conflict_sub": 39.62,
+      "climate_sub": 0.07,
+      "n_countries": 38,
+      "gti_raw": 23.8
+    },
+    {
+      "date": "2014-12-01",
+      "gti": 23.14,
+      "conflict_sub": 37.33,
+      "climate_sub": 1.85,
+      "n_countries": 42,
+      "gti_raw": 23.14
+    },
+    {
+      "date": "2015-01-01",
+      "gti": 81.79,
+      "conflict_sub": 69.65,
+      "climate_sub": 100.0,
+      "n_countries": 39,
+      "gti_raw": 81.79
+    },
+    {
+      "date": "2015-02-01",
+      "gti": 39.65,
+      "conflict_sub": 66.09,
+      "climate_sub": 0.0,
+      "n_countries": 37,
+      "gti_raw": 39.65
+    },
+    {
+      "date": "2015-03-01",
+      "gti": 30.57,
+      "conflict_sub": 50.85,
+      "climate_sub": 0.16,
+      "n_countries": 38,
+      "gti_raw": 30.57
+    },
+    {
+      "date": "2015-04-01",
+      "gti": 26.83,
+      "conflict_sub": 42.84,
+      "climate_sub": 2.82,
+      "n_countries": 38,
+      "gti_raw": 26.83
+    },
+    {
+      "date": "2015-05-01",
+      "gti": 21.05,
+      "conflict_sub": 34.47,
+      "climate_sub": 0.92,
+      "n_countries": 37,
+      "gti_raw": 21.05
+    },
+    {
+      "date": "2015-06-01",
+      "gti": 19.37,
+      "conflict_sub": 28.32,
+      "climate_sub": 5.94,
+      "n_countries": 37,
+      "gti_raw": 19.37
+    },
+    {
+      "date": "2015-07-01",
+      "gti": 27.51,
+      "conflict_sub": 41.71,
+      "climate_sub": 6.22,
+      "n_countries": 41,
+      "gti_raw": 27.51
+    },
+    {
+      "date": "2015-08-01",
+      "gti": 19.94,
+      "conflict_sub": 30.96,
+      "climate_sub": 3.41,
+      "n_countries": 36,
+      "gti_raw": 19.94
+    },
+    {
+      "date": "2015-09-01",
+      "gti": 21.69,
+      "conflict_sub": 33.85,
+      "climate_sub": 3.45,
+      "n_countries": 38,
+      "gti_raw": 21.69
+    },
+    {
+      "date": "2015-10-01",
+      "gti": 17.45,
+      "conflict_sub": 26.85,
+      "climate_sub": 3.35,
+      "n_countries": 39,
+      "gti_raw": 17.45
+    },
+    {
+      "date": "2015-11-01",
+      "gti": 15.37,
+      "conflict_sub": 24.8,
+      "climate_sub": 1.23,
+      "n_countries": 38,
+      "gti_raw": 15.37
+    },
+    {
+      "date": "2015-12-01",
+      "gti": 17.52,
+      "conflict_sub": 28.74,
+      "climate_sub": 0.7,
+      "n_countries": 39,
+      "gti_raw": 17.52
+    },
+    {
+      "date": "2016-01-01",
+      "gti": 27.9,
+      "conflict_sub": 28.17,
+      "climate_sub": 27.5,
+      "n_countries": 40,
+      "gti_raw": 27.9
+    },
+    {
+      "date": "2016-02-01",
+      "gti": 23.84,
+      "conflict_sub": 38.5,
+      "climate_sub": 1.84,
+      "n_countries": 38,
+      "gti_raw": 23.84
+    },
+    {
+      "date": "2016-03-01",
+      "gti": 21.75,
+      "conflict_sub": 36.09,
+      "climate_sub": 0.24,
+      "n_countries": 39,
+      "gti_raw": 21.75
+    },
+    {
+      "date": "2016-04-01",
+      "gti": 23.64,
+      "conflict_sub": 39.15,
+      "climate_sub": 0.38,
+      "n_countries": 41,
+      "gti_raw": 23.64
+    },
+    {
+      "date": "2016-05-01",
+      "gti": 17.87,
+      "conflict_sub": 28.82,
+      "climate_sub": 1.43,
+      "n_countries": 43,
+      "gti_raw": 17.87
+    },
+    {
+      "date": "2016-06-01",
+      "gti": 29.22,
+      "conflict_sub": 33.82,
+      "climate_sub": 22.31,
+      "n_countries": 40,
+      "gti_raw": 29.22
+    },
+    {
+      "date": "2016-07-01",
+      "gti": 16.14,
+      "conflict_sub": 25.59,
+      "climate_sub": 1.97,
+      "n_countries": 38,
+      "gti_raw": 16.14
+    },
+    {
+      "date": "2016-08-01",
+      "gti": 17.3,
+      "conflict_sub": 28.12,
+      "climate_sub": 1.07,
+      "n_countries": 42,
+      "gti_raw": 17.3
+    },
+    {
+      "date": "2016-09-01",
+      "gti": 15.41,
+      "conflict_sub": 25.12,
+      "climate_sub": 0.84,
+      "n_countries": 37,
+      "gti_raw": 15.41
+    },
+    {
+      "date": "2016-10-01",
+      "gti": 18.51,
+      "conflict_sub": 30.02,
+      "climate_sub": 1.25,
+      "n_countries": 37,
+      "gti_raw": 18.51
+    },
+    {
+      "date": "2016-11-01",
+      "gti": 17.43,
+      "conflict_sub": 28.44,
+      "climate_sub": 0.91,
+      "n_countries": 41,
+      "gti_raw": 17.43
+    },
+    {
+      "date": "2016-12-01",
+      "gti": 18.27,
+      "conflict_sub": 29.8,
+      "climate_sub": 0.99,
+      "n_countries": 38,
+      "gti_raw": 18.27
+    },
+    {
+      "date": "2017-01-01",
+      "gti": 18.58,
+      "conflict_sub": 29.71,
+      "climate_sub": 1.87,
+      "n_countries": 39,
+      "gti_raw": 18.58
+    },
+    {
+      "date": "2017-02-01",
+      "gti": 15.72,
+      "conflict_sub": 24.43,
+      "climate_sub": 2.65,
+      "n_countries": 40,
+      "gti_raw": 15.72
+    },
+    {
+      "date": "2017-03-01",
+      "gti": 15.8,
+      "conflict_sub": 25.46,
+      "climate_sub": 1.3,
+      "n_countries": 43,
+      "gti_raw": 15.8
+    },
+    {
+      "date": "2017-04-01",
+      "gti": 17.4,
+      "conflict_sub": 27.61,
+      "climate_sub": 2.07,
+      "n_countries": 40,
+      "gti_raw": 17.4
+    },
+    {
+      "date": "2017-05-01",
+      "gti": 19.0,
+      "conflict_sub": 30.31,
+      "climate_sub": 2.04,
+      "n_countries": 42,
+      "gti_raw": 19.0
+    },
+    {
+      "date": "2017-06-01",
+      "gti": 18.44,
+      "conflict_sub": 27.78,
+      "climate_sub": 4.42,
+      "n_countries": 42,
+      "gti_raw": 18.44
+    },
+    {
+      "date": "2017-07-01",
+      "gti": 20.3,
+      "conflict_sub": 33.56,
+      "climate_sub": 0.4,
+      "n_countries": 38,
+      "gti_raw": 20.3
+    },
+    {
+      "date": "2017-08-01",
+      "gti": 19.5,
+      "conflict_sub": 26.41,
+      "climate_sub": 9.15,
+      "n_countries": 37,
+      "gti_raw": 19.5
+    },
+    {
+      "date": "2017-09-01",
+      "gti": 17.41,
+      "conflict_sub": 26.34,
+      "climate_sub": 4.01,
+      "n_countries": 39,
+      "gti_raw": 17.41
+    },
+    {
+      "date": "2017-10-01",
+      "gti": 21.44,
+      "conflict_sub": 35.56,
+      "climate_sub": 0.24,
+      "n_countries": 41,
+      "gti_raw": 21.44
+    },
+    {
+      "date": "2017-11-01",
+      "gti": 18.29,
+      "conflict_sub": 29.44,
+      "climate_sub": 1.55,
+      "n_countries": 41,
+      "gti_raw": 18.29
+    },
+    {
+      "date": "2017-12-01",
+      "gti": 14.53,
+      "conflict_sub": 23.66,
+      "climate_sub": 0.85,
+      "n_countries": 41,
+      "gti_raw": 14.53
+    },
+    {
+      "date": "2018-01-01",
+      "gti": 17.54,
+      "conflict_sub": 28.51,
+      "climate_sub": 1.09,
+      "n_countries": 40,
+      "gti_raw": 17.54
+    },
+    {
+      "date": "2018-02-01",
+      "gti": 14.48,
+      "conflict_sub": 23.95,
+      "climate_sub": 0.27,
+      "n_countries": 41,
+      "gti_raw": 14.48
+    },
+    {
+      "date": "2018-03-01",
+      "gti": 15.26,
+      "conflict_sub": 25.29,
+      "climate_sub": 0.22,
+      "n_countries": 43,
+      "gti_raw": 15.26
+    },
+    {
+      "date": "2018-04-01",
+      "gti": 20.03,
+      "conflict_sub": 30.47,
+      "climate_sub": 4.36,
+      "n_countries": 39,
+      "gti_raw": 20.03
+    },
+    {
+      "date": "2018-05-01",
+      "gti": 18.52,
+      "conflict_sub": 30.63,
+      "climate_sub": 0.37,
+      "n_countries": 41,
+      "gti_raw": 18.52
+    },
+    {
+      "date": "2018-06-01",
+      "gti": 22.06,
+      "conflict_sub": 35.55,
+      "climate_sub": 1.82,
+      "n_countries": 42,
+      "gti_raw": 22.06
+    },
+    {
+      "date": "2018-07-01",
+      "gti": 17.15,
+      "conflict_sub": 27.44,
+      "climate_sub": 1.71,
+      "n_countries": 42,
+      "gti_raw": 17.15
+    },
+    {
+      "date": "2018-08-01",
+      "gti": 18.4,
+      "conflict_sub": 25.63,
+      "climate_sub": 7.54,
+      "n_countries": 38,
+      "gti_raw": 18.4
+    },
+    {
+      "date": "2018-09-01",
+      "gti": 17.94,
+      "conflict_sub": 26.12,
+      "climate_sub": 5.68,
+      "n_countries": 39,
+      "gti_raw": 17.94
+    },
+    {
+      "date": "2018-10-01",
+      "gti": 15.91,
+      "conflict_sub": 26.19,
+      "climate_sub": 0.48,
+      "n_countries": 42,
+      "gti_raw": 15.91
+    },
+    {
+      "date": "2018-11-01",
+      "gti": 15.69,
+      "conflict_sub": 26.07,
+      "climate_sub": 0.13,
+      "n_countries": 42,
+      "gti_raw": 15.69
+    },
+    {
+      "date": "2018-12-01",
+      "gti": 21.53,
+      "conflict_sub": 35.3,
+      "climate_sub": 0.87,
+      "n_countries": 42,
+      "gti_raw": 21.53
+    },
+    {
+      "date": "2019-01-01",
+      "gti": 25.94,
+      "conflict_sub": 36.78,
+      "climate_sub": 9.66,
+      "n_countries": 40,
+      "gti_raw": 25.94
+    },
+    {
+      "date": "2019-02-01",
+      "gti": 20.78,
+      "conflict_sub": 34.28,
+      "climate_sub": 0.53,
+      "n_countries": 42,
+      "gti_raw": 20.78
+    },
+    {
+      "date": "2019-03-01",
+      "gti": 21.57,
+      "conflict_sub": 33.31,
+      "climate_sub": 3.98,
+      "n_countries": 40,
+      "gti_raw": 21.57
+    },
+    {
+      "date": "2019-04-01",
+      "gti": 20.37,
+      "conflict_sub": 33.32,
+      "climate_sub": 0.94,
+      "n_countries": 41,
+      "gti_raw": 20.37
+    },
+    {
+      "date": "2019-05-01",
+      "gti": 20.31,
+      "conflict_sub": 29.86,
+      "climate_sub": 6.0,
+      "n_countries": 43,
+      "gti_raw": 20.31
+    },
+    {
+      "date": "2019-06-01",
+      "gti": 25.16,
+      "conflict_sub": 39.32,
+      "climate_sub": 3.9,
+      "n_countries": 45,
+      "gti_raw": 25.16
+    },
+    {
+      "date": "2019-07-01",
+      "gti": 19.62,
+      "conflict_sub": 31.8,
+      "climate_sub": 1.34,
+      "n_countries": 40,
+      "gti_raw": 19.62
+    },
+    {
+      "date": "2019-08-01",
+      "gti": 15.94,
+      "conflict_sub": 26.34,
+      "climate_sub": 0.33,
+      "n_countries": 43,
+      "gti_raw": 15.94
+    },
+    {
+      "date": "2019-09-01",
+      "gti": 16.42,
+      "conflict_sub": 26.04,
+      "climate_sub": 2.0,
+      "n_countries": 40,
+      "gti_raw": 16.42
+    },
+    {
+      "date": "2019-10-01",
+      "gti": 15.35,
+      "conflict_sub": 25.09,
+      "climate_sub": 0.74,
+      "n_countries": 43,
+      "gti_raw": 15.35
+    },
+    {
+      "date": "2019-11-01",
+      "gti": 15.58,
+      "conflict_sub": 25.68,
+      "climate_sub": 0.42,
+      "n_countries": 43,
+      "gti_raw": 15.58
+    },
+    {
+      "date": "2019-12-01",
+      "gti": 19.94,
+      "conflict_sub": 31.76,
+      "climate_sub": 2.21,
+      "n_countries": 43,
+      "gti_raw": 19.94
+    },
+    {
+      "date": "2020-01-01",
+      "gti": 24.23,
+      "conflict_sub": 36.92,
+      "climate_sub": 5.18,
+      "n_countries": 41,
+      "gti_raw": 24.23
+    },
+    {
+      "date": "2020-02-01",
+      "gti": 19.41,
+      "conflict_sub": 32.28,
+      "climate_sub": 0.1,
+      "n_countries": 45,
+      "gti_raw": 19.41
+    },
+    {
+      "date": "2020-03-01",
+      "gti": 24.38,
+      "conflict_sub": 40.43,
+      "climate_sub": 0.32,
+      "n_countries": 44,
+      "gti_raw": 24.38
+    },
+    {
+      "date": "2020-04-01",
+      "gti": 27.65,
+      "conflict_sub": 45.46,
+      "climate_sub": 0.93,
+      "n_countries": 44,
+      "gti_raw": 27.65
+    },
+    {
+      "date": "2020-05-01",
+      "gti": 34.31,
+      "conflict_sub": 51.86,
+      "climate_sub": 7.98,
+      "n_countries": 45,
+      "gti_raw": 34.31
+    },
+    {
+      "date": "2020-06-01",
+      "gti": 29.65,
+      "conflict_sub": 45.25,
+      "climate_sub": 6.26,
+      "n_countries": 44,
+      "gti_raw": 29.65
+    },
+    {
+      "date": "2020-07-01",
+      "gti": 24.48,
+      "conflict_sub": 40.47,
+      "climate_sub": 0.5,
+      "n_countries": 45,
+      "gti_raw": 24.48
+    },
+    {
+      "date": "2020-08-01",
+      "gti": 19.37,
+      "conflict_sub": 31.86,
+      "climate_sub": 0.65,
+      "n_countries": 44,
+      "gti_raw": 19.37
+    },
+    {
+      "date": "2020-09-01",
+      "gti": 17.31,
+      "conflict_sub": 28.61,
+      "climate_sub": 0.35,
+      "n_countries": 42,
+      "gti_raw": 17.31
+    },
+    {
+      "date": "2020-10-01",
+      "gti": 20.17,
+      "conflict_sub": 31.56,
+      "climate_sub": 3.08,
+      "n_countries": 44,
+      "gti_raw": 20.17
+    },
+    {
+      "date": "2020-11-01",
+      "gti": 34.36,
+      "conflict_sub": 55.2,
+      "climate_sub": 3.09,
+      "n_countries": 43,
+      "gti_raw": 34.36
+    },
+    {
+      "date": "2020-12-01",
+      "gti": 26.57,
+      "conflict_sub": 42.97,
+      "climate_sub": 1.97,
+      "n_countries": 43,
+      "gti_raw": 26.57
+    },
+    {
+      "date": "2021-01-01",
+      "gti": 35.07,
+      "conflict_sub": 50.97,
+      "climate_sub": 11.22,
+      "n_countries": 43,
+      "gti_raw": 35.07
+    },
+    {
+      "date": "2021-02-01",
+      "gti": 23.82,
+      "conflict_sub": 39.5,
+      "climate_sub": 0.31,
+      "n_countries": 43,
+      "gti_raw": 23.82
+    },
+    {
+      "date": "2021-03-01",
+      "gti": 32.97,
+      "conflict_sub": 50.85,
+      "climate_sub": 6.15,
+      "n_countries": 44,
+      "gti_raw": 32.97
+    },
+    {
+      "date": "2021-04-01",
+      "gti": 33.38,
+      "conflict_sub": 55.34,
+      "climate_sub": 0.44,
+      "n_countries": 43,
+      "gti_raw": 33.38
+    },
+    {
+      "date": "2021-05-01",
+      "gti": 27.47,
+      "conflict_sub": 43.34,
+      "climate_sub": 3.66,
+      "n_countries": 43,
+      "gti_raw": 27.47
+    },
+    {
+      "date": "2021-06-01",
+      "gti": 34.59,
+      "conflict_sub": 54.08,
+      "climate_sub": 5.35,
+      "n_countries": 41,
+      "gti_raw": 34.59
+    },
+    {
+      "date": "2021-07-01",
+      "gti": 30.74,
+      "conflict_sub": 50.53,
+      "climate_sub": 1.06,
+      "n_countries": 42,
+      "gti_raw": 30.74
+    },
+    {
+      "date": "2021-08-01",
+      "gti": 38.97,
+      "conflict_sub": 64.3,
+      "climate_sub": 0.97,
+      "n_countries": 43,
+      "gti_raw": 38.97
+    },
+    {
+      "date": "2021-09-01",
+      "gti": 29.37,
+      "conflict_sub": 48.65,
+      "climate_sub": 0.45,
+      "n_countries": 42,
+      "gti_raw": 29.37
+    },
+    {
+      "date": "2021-10-01",
+      "gti": 28.17,
+      "conflict_sub": 46.29,
+      "climate_sub": 0.98,
+      "n_countries": 44,
+      "gti_raw": 28.17
+    },
+    {
+      "date": "2021-11-01",
+      "gti": 31.28,
+      "conflict_sub": 51.31,
+      "climate_sub": 1.24,
+      "n_countries": 44,
+      "gti_raw": 31.28
+    },
+    {
+      "date": "2021-12-01",
+      "gti": 34.15,
+      "conflict_sub": 54.71,
+      "climate_sub": 3.3,
+      "n_countries": 41,
+      "gti_raw": 34.15
+    },
+    {
+      "date": "2022-01-01",
+      "gti": 48.21,
+      "conflict_sub": 59.27,
+      "climate_sub": 31.62,
+      "n_countries": 42,
+      "gti_raw": 48.21
+    },
+    {
+      "date": "2022-02-01",
+      "gti": 32.15,
+      "conflict_sub": 53.42,
+      "climate_sub": 0.26,
+      "n_countries": 40,
+      "gti_raw": 32.15
+    },
+    {
+      "date": "2022-03-01",
+      "gti": 41.96,
+      "conflict_sub": 69.79,
+      "climate_sub": 0.23,
+      "n_countries": 44,
+      "gti_raw": 41.96
+    },
+    {
+      "date": "2022-04-01",
+      "gti": 31.85,
+      "conflict_sub": 52.54,
+      "climate_sub": 0.81,
+      "n_countries": 42,
+      "gti_raw": 31.85
+    },
+    {
+      "date": "2022-05-01",
+      "gti": 33.92,
+      "conflict_sub": 54.18,
+      "climate_sub": 3.52,
+      "n_countries": 44,
+      "gti_raw": 33.92
+    },
+    {
+      "date": "2022-06-01",
+      "gti": 40.22,
+      "conflict_sub": 59.61,
+      "climate_sub": 11.13,
+      "n_countries": 44,
+      "gti_raw": 40.22
+    },
+    {
+      "date": "2022-07-01",
+      "gti": 35.74,
+      "conflict_sub": 58.65,
+      "climate_sub": 1.38,
+      "n_countries": 41,
+      "gti_raw": 35.74
+    },
+    {
+      "date": "2022-08-01",
+      "gti": 30.81,
+      "conflict_sub": 50.82,
+      "climate_sub": 0.8,
+      "n_countries": 43,
+      "gti_raw": 30.81
+    },
+    {
+      "date": "2022-09-01",
+      "gti": 32.89,
+      "conflict_sub": 53.5,
+      "climate_sub": 1.97,
+      "n_countries": 43,
+      "gti_raw": 32.89
+    },
+    {
+      "date": "2022-10-01",
+      "gti": 33.93,
+      "conflict_sub": 55.29,
+      "climate_sub": 1.89,
+      "n_countries": 43,
+      "gti_raw": 33.93
+    },
+    {
+      "date": "2022-11-01",
+      "gti": 35.09,
+      "conflict_sub": 57.94,
+      "climate_sub": 0.82,
+      "n_countries": 43,
+      "gti_raw": 35.09
+    },
+    {
+      "date": "2022-12-01",
+      "gti": 33.59,
+      "conflict_sub": 55.67,
+      "climate_sub": 0.46,
+      "n_countries": 45,
+      "gti_raw": 33.59
+    },
+    {
+      "date": "2023-01-01",
+      "gti": 30.35,
+      "conflict_sub": 49.48,
+      "climate_sub": 1.65,
+      "n_countries": 44,
+      "gti_raw": 30.35
+    },
+    {
+      "date": "2023-02-01",
+      "gti": 35.77,
+      "conflict_sub": 54.35,
+      "climate_sub": 7.88,
+      "n_countries": 44,
+      "gti_raw": 35.77
+    },
+    {
+      "date": "2023-03-01",
+      "gti": 32.02,
+      "conflict_sub": 52.56,
+      "climate_sub": 1.2,
+      "n_countries": 44,
+      "gti_raw": 32.02
+    },
+    {
+      "date": "2023-04-01",
+      "gti": 38.31,
+      "conflict_sub": 63.7,
+      "climate_sub": 0.22,
+      "n_countries": 45,
+      "gti_raw": 38.31
+    },
+    {
+      "date": "2023-05-01",
+      "gti": 42.79,
+      "conflict_sub": 69.9,
+      "climate_sub": 2.13,
+      "n_countries": 43,
+      "gti_raw": 42.79
+    },
+    {
+      "date": "2023-06-01",
+      "gti": 52.7,
+      "conflict_sub": 81.75,
+      "climate_sub": 9.11,
+      "n_countries": 43,
+      "gti_raw": 52.7
+    },
+    {
+      "date": "2023-07-01",
+      "gti": 45.17,
+      "conflict_sub": 73.84,
+      "climate_sub": 2.18,
+      "n_countries": 44,
+      "gti_raw": 45.17
+    },
+    {
+      "date": "2023-08-01",
+      "gti": 60.51,
+      "conflict_sub": 99.93,
+      "climate_sub": 1.38,
+      "n_countries": 40,
+      "gti_raw": 60.51
+    },
+    {
+      "date": "2023-09-01",
+      "gti": 53.89,
+      "conflict_sub": 88.29,
+      "climate_sub": 2.3,
+      "n_countries": 41,
+      "gti_raw": 53.89
+    },
+    {
+      "date": "2023-10-01",
+      "gti": 46.48,
+      "conflict_sub": 75.13,
+      "climate_sub": 3.5,
+      "n_countries": 44,
+      "gti_raw": 46.48
+    },
+    {
+      "date": "2023-11-01",
+      "gti": 53.39,
+      "conflict_sub": 88.29,
+      "climate_sub": 1.04,
+      "n_countries": 41,
+      "gti_raw": 53.39
+    },
+    {
+      "date": "2023-12-01",
+      "gti": 45.4,
+      "conflict_sub": 73.92,
+      "climate_sub": 2.63,
+      "n_countries": 41,
+      "gti_raw": 45.4
+    },
+    {
+      "date": "2024-01-01",
+      "gti": 43.35,
+      "conflict_sub": 70.09,
+      "climate_sub": 3.24,
+      "n_countries": 43,
+      "gti_raw": 43.35
+    },
+    {
+      "date": "2024-02-01",
+      "gti": 45.56,
+      "conflict_sub": 73.66,
+      "climate_sub": 3.41,
+      "n_countries": 40,
+      "gti_raw": 45.56
+    },
+    {
+      "date": "2024-03-01",
+      "gti": 40.54,
+      "conflict_sub": 66.96,
+      "climate_sub": 0.92,
+      "n_countries": 42,
+      "gti_raw": 40.54
+    },
+    {
+      "date": "2024-04-01",
+      "gti": 53.13,
+      "conflict_sub": 78.99,
+      "climate_sub": 14.34,
+      "n_countries": 40,
+      "gti_raw": 53.13
+    },
+    {
+      "date": "2024-05-01",
+      "gti": 48.78,
+      "conflict_sub": 77.59,
+      "climate_sub": 5.57,
+      "n_countries": 42,
+      "gti_raw": 48.78
+    },
+    {
+      "date": "2024-06-01",
+      "gti": 51.66,
+      "conflict_sub": 84.91,
+      "climate_sub": 1.79,
+      "n_countries": 43,
+      "gti_raw": 51.66
+    },
+    {
+      "date": "2024-07-01",
+      "gti": 47.81,
+      "conflict_sub": 77.79,
+      "climate_sub": 2.83,
+      "n_countries": 42,
+      "gti_raw": 47.81
+    },
+    {
+      "date": "2024-08-01",
+      "gti": 47.61,
+      "conflict_sub": 75.22,
+      "climate_sub": 6.18,
+      "n_countries": 41,
+      "gti_raw": 47.61
+    },
+    {
+      "date": "2024-09-01",
+      "gti": 42.12,
+      "conflict_sub": 67.91,
+      "climate_sub": 3.44,
+      "n_countries": 42,
+      "gti_raw": 42.12
+    },
+    {
+      "date": "2024-10-01",
+      "gti": 56.02,
+      "conflict_sub": 90.48,
+      "climate_sub": 4.33,
+      "n_countries": 44,
+      "gti_raw": 56.02
+    },
+    {
+      "date": "2024-11-01",
+      "gti": 47.69,
+      "conflict_sub": 77.22,
+      "climate_sub": 3.4,
+      "n_countries": 43,
+      "gti_raw": 47.69
+    },
+    {
+      "date": "2024-12-01",
+      "gti": 54.67,
+      "conflict_sub": 90.94,
+      "climate_sub": 0.28,
+      "n_countries": 41,
+      "gti_raw": 54.67
+    },
+    {
+      "date": "2025-01-01",
+      "gti": 64.07,
+      "conflict_sub": 104.9,
+      "climate_sub": 2.83,
+      "n_countries": 42,
+      "gti_raw": 64.07
+    },
+    {
+      "date": "2025-02-01",
+      "gti": 58.07,
+      "conflict_sub": 96.11,
+      "climate_sub": 1.0,
+      "n_countries": 42,
+      "gti_raw": 58.07
+    },
+    {
+      "date": "2025-03-01",
+      "gti": 62.12,
+      "conflict_sub": 102.89,
+      "climate_sub": 0.95,
+      "n_countries": 41,
+      "gti_raw": 62.12
+    },
+    {
+      "date": "2025-04-01",
+      "gti": 58.52,
+      "conflict_sub": 97.4,
+      "climate_sub": 0.2,
+      "n_countries": 40,
+      "gti_raw": 58.52
+    },
+    {
+      "date": "2025-05-01",
+      "gti": 51.97,
+      "conflict_sub": 86.25,
+      "climate_sub": 0.55,
+      "n_countries": 42,
+      "gti_raw": 51.97
+    },
+    {
+      "date": "2025-06-01",
+      "gti": 55.43,
+      "conflict_sub": 87.39,
+      "climate_sub": 7.49,
+      "n_countries": 44,
+      "gti_raw": 55.43
+    },
+    {
+      "date": "2025-07-01",
+      "gti": 50.42,
+      "conflict_sub": 81.64,
+      "climate_sub": 3.59,
+      "n_countries": 43,
+      "gti_raw": 50.42
+    },
+    {
+      "date": "2025-08-01",
+      "gti": 44.72,
+      "conflict_sub": 73.75,
+      "climate_sub": 1.19,
+      "n_countries": 44,
+      "gti_raw": 44.72
+    },
+    {
+      "date": "2025-09-01",
+      "gti": 45.86,
+      "conflict_sub": 74.39,
+      "climate_sub": 3.07,
+      "n_countries": 44,
+      "gti_raw": 45.86
+    },
+    {
+      "date": "2025-10-01",
+      "gti": 66.04,
+      "conflict_sub": 107.57,
+      "climate_sub": 3.75,
+      "n_countries": 42,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 66.04
+    },
+    {
+      "date": "2025-11-01",
+      "gti": 49.22,
+      "conflict_sub": 77.01,
+      "climate_sub": 7.53,
+      "n_countries": 42,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 49.22
+    },
+    {
+      "date": "2025-12-01",
+      "gti": 47.26,
+      "conflict_sub": 78.53,
+      "climate_sub": 0.35,
+      "n_countries": 42,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 47.26
+    },
+    {
+      "date": "2026-01-01",
+      "gti": 46.51,
+      "conflict_sub": 76.92,
+      "climate_sub": 0.9,
+      "n_countries": 42,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 46.51
+    },
+    {
+      "date": "2026-02-01",
+      "gti": 42.04,
+      "conflict_sub": 69.84,
+      "climate_sub": 0.33,
+      "n_countries": 42,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 42.04
+    },
+    {
+      "date": "2026-03-01",
+      "gti": 46.93,
+      "conflict_sub": 78.12,
+      "climate_sub": 0.15,
+      "n_countries": 42,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 46.93
+    },
+    {
+      "date": "2026-04-01",
+      "gti": 49.59,
+      "conflict_sub": 82.17,
+      "climate_sub": 0.72,
+      "n_countries": 42,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 49.59
+    },
+    {
+      "date": "2026-05-01",
+      "gti": 50.79,
+      "conflict_sub": 84.65,
+      "climate_sub": 0.0,
+      "n_countries": 42,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 50.79
+    },
+    {
+      "date": "2026-06-01",
+      "gti": 40.56,
+      "conflict_sub": 67.6,
+      "climate_sub": 0.0,
+      "n_countries": 42,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 40.56
+    },
+    {
+      "date": "2026-07-01",
+      "gti": 42.58,
+      "conflict_sub": 70.96,
+      "climate_sub": 0.0,
+      "n_countries": 42,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 42.58
+    },
+    {
+      "date": "2026-08-01",
+      "gti": 39.47,
+      "conflict_sub": 65.79,
+      "climate_sub": 0.0,
+      "n_countries": 42,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 39.47
+    },
+    {
+      "date": "2026-09-01",
+      "gti": 33.02,
+      "conflict_sub": 55.04,
+      "climate_sub": 0.0,
+      "n_countries": 42,
+      "estimated": true,
+      "source": "ACLED monthly aggregates (HDX), scaled per country to the event-level fatalities",
+      "gti_raw": 33.02
+    }
+  ]
+}

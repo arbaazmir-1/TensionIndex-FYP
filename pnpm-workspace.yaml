@@ -1,0 +1,5 @@
+packages:
+  - apps/web
+  - apps/server
+allowBuilds:
+  vue-demi: set this to true or false

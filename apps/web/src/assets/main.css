@@ -1,0 +1,649 @@
+@import 'tailwindcss';
+
+/* ==========================================================================
+   TensionIndex design tokens (Swiss / International Typographic style)
+   One muted vermilion accent derived from the brand red #D42D1F
+   (OKLCH hue 29.7, chroma cut to ~70%). It only ever means tension or
+   "look here". Everything else is warm neutral. Series colours were run
+   through the dataviz palette validator (all checks pass on white,
+   all-pairs: worst CVD dE 15.7, normal-vision dE 18.2).
+   Chart code cannot read CSS variables inside SVG attributes, so
+   src/lib/constants.ts (TOKENS) mirrors the colour values below.
+   ========================================================================== */
+:root {
+  /* Surfaces */
+  --canvas: #ececea; /* app background: near-neutral, cards sit on it in white */
+  --surface: #ffffff; /* cards, sidebar (opaque) */
+  --surface-2: #f5f5f2; /* insets, row hover, code */
+  --surface-3: #eaeae7; /* skeletons, pressed */
+
+  /* Ink. WCAG on white / canvas: ink 18.3, ink-2 9.9 / 8.4, ink-3 6.0 / 5.1 (all AA text).
+     ink-4 is 3.4:1: graphical marks and icons only, never text. */
+  --ink: #161513;
+  --ink-2: #45433e;
+  --ink-3: #66635d;
+  --ink-4: #8f8b84;
+
+  /* Rules */
+  --line: #e3e2de; /* hairlines inside white cards, gridlines */
+  --line-2: #cfccc5; /* card outlines, axis baselines, strong rules */
+
+  /* Accent: muted brand vermilion, hsl(6 52% 47%) */
+  --accent: #b6463a;
+  --accent-ink: #852f25; /* text on light surfaces, 8.6:1 */
+  --accent-tint: #fbeeeb;
+  --accent-line: #efcfc8;
+  --accent-on-dark: #e07a6b;
+
+  /* Muted green: only for "we surpass a published reference" (text 6.9:1 on its tint) */
+  --good: #488b5c;
+  --good-ink: #2d5c3b;
+  --good-tint: #e7f6ea;
+  --good-line: #c2e1c9;
+
+  /* Data series (commodity identity) */
+  --oil: #9e4334;
+  --wheat: #b58839;
+  --gas: #296b9f;
+  --climate: #296b9f;
+
+  /* Type */
+  --font-display: 'Plus Jakarta Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-text: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-code: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --fs-2xs: 11px;
+  --fs-xs: 12px;
+  --fs-sm: 13px;
+  --fs-base: 14px;
+  --fs-md: 16px;
+  --fs-lg: 20px;
+  --fs-xl: 28px;
+  --fs-2xl: 40px;
+  --fs-3xl: 64px;
+  --tracking-label: 0.08em;
+
+  /* Space: 8px grid */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 40px;
+  --s-8: 48px;
+  --s-9: 64px;
+
+  /* Radii: hierarchy, not one radius for everything */
+  --r-xs: 4px;
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 16px;
+  --r-pill: 999px;
+
+  /* Elevation: kept very quiet */
+  --shadow-1: 0 1px 2px rgba(26, 25, 23, 0.04);
+  --shadow-2: 0 10px 28px -12px rgba(26, 25, 23, 0.22), 0 1px 2px rgba(26, 25, 23, 0.06);
+
+  --sidebar-w: 232px;
+  --topbar-h: 56px;
+
+  /* Motion: transform and opacity only */
+  --dur-fast: 160ms;
+  --dur-base: 320ms;
+  --dur-slow: 600ms;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --focus: 0 0 0 2px var(--surface), 0 0 0 4px var(--ink);
+}
+
+@media (max-width: 1199px) {
+  :root {
+    --sidebar-w: 72px;
+  }
+}
+@media (max-width: 899px) {
+  :root {
+    --sidebar-w: 0px;
+  }
+}
+
+/* Tailwind utilities read the same tokens (bg-canvas, text-ink-3, font-display ...) */
+@theme inline {
+  --font-sans: var(--font-text);
+  --font-mono: var(--font-code);
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-ink-4: var(--ink-4);
+  --color-line: var(--line);
+  --color-line-2: var(--line-2);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+  --color-accent-tint: var(--accent-tint);
+  --color-oil: var(--oil);
+  --color-wheat: var(--wheat);
+  --color-gas: var(--gas);
+  --radius-sm: var(--r-sm);
+  --radius-md: var(--r-md);
+  --radius-lg: var(--r-lg);
+}
+
+/* ==========================================================================
+   Base
+   ========================================================================== */
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--canvas);
+    color: var(--ink);
+    font-family: var(--font-text);
+    font-size: var(--fs-base);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+    margin: 0;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  ::selection {
+    background: var(--accent-tint);
+    color: var(--accent-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--line-2);
+    border-radius: var(--r-pill);
+    border: 2px solid var(--canvas);
+  }
+
+  input[type='range'] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(to right, var(--ink) var(--pct, 50%), var(--line-2) var(--pct, 50%));
+    border-radius: var(--r-pill);
+    cursor: pointer;
+  }
+  input[type='range']::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--surface);
+    border: 1.5px solid var(--ink);
+    box-shadow: var(--shadow-1);
+  }
+  input[type='range']::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--surface);
+    border: 1.5px solid var(--ink);
+  }
+}
+
+/* ==========================================================================
+   Shared components (views add layout on top; scoped CSS wins over these)
+   ========================================================================== */
+@layer components {
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line-2);
+    border-radius: var(--r-lg);
+    box-shadow: var(--shadow-1);
+    padding: var(--s-5);
+    min-width: 0;
+  }
+
+  .card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--s-2) var(--s-4);
+    margin-bottom: var(--s-4);
+  }
+  /* The title keeps a readable measure; tags and legends wrap below it on narrow cards. */
+  .card-head > :first-child {
+    flex: 1 1 320px;
+  }
+
+  /* Small uppercase tracked label (data labels, column heads) */
+  .label {
+    font-family: var(--font-text);
+    font-size: var(--fs-2xs);
+    font-weight: 600;
+    letter-spacing: var(--tracking-label);
+    text-transform: uppercase;
+    color: var(--ink-3);
+    line-height: 1.3;
+  }
+
+  .num {
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+
+  /* Big numerals */
+  .figure {
+    font-family: var(--font-display);
+    font-weight: 500;
+    letter-spacing: -0.03em;
+    line-height: 1;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+
+  .muted {
+    color: var(--ink-3);
+  }
+
+  .link {
+    color: var(--ink);
+    text-decoration: underline;
+    text-decoration-color: var(--line-2);
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+    font-weight: 500;
+    transition: text-decoration-color var(--dur-fast) var(--ease);
+  }
+  .link:hover {
+    text-decoration-color: var(--ink);
+  }
+
+  /* Text tabs: inactive grey, active ink + rule */
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--s-1) var(--s-4);
+    min-width: 0;
+  }
+  .tab {
+    position: relative;
+    padding: 6px 0;
+    border: 0;
+    background: none;
+    cursor: pointer;
+    font-family: var(--font-text);
+    font-size: var(--fs-xs);
+    font-weight: 600;
+    letter-spacing: var(--tracking-label);
+    text-transform: uppercase;
+    color: var(--ink-3);
+    transition: color var(--dur-fast) var(--ease);
+  }
+  .tab::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 1.5px;
+    background: var(--ink);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform var(--dur-base) var(--ease);
+  }
+  .tab:hover {
+    color: var(--ink);
+  }
+  .tab.active,
+  .tab[aria-selected='true'] {
+    color: var(--ink);
+  }
+  .tab.active::after,
+  .tab[aria-selected='true']::after {
+    transform: scaleX(1);
+  }
+
+  /* Plain button */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 32px;
+    padding: 0 var(--s-3);
+    border: 1px solid var(--line-2);
+    border-radius: var(--r-sm);
+    background: var(--surface);
+    color: var(--ink-2);
+    font: 500 var(--fs-sm) / 1 var(--font-text);
+    cursor: pointer;
+    transition:
+      border-color var(--dur-fast) var(--ease),
+      background-color var(--dur-fast) var(--ease),
+      color var(--dur-fast) var(--ease),
+      transform var(--dur-fast) var(--ease);
+  }
+  .btn:hover {
+    border-color: var(--ink);
+    color: var(--ink);
+  }
+  .btn:active {
+    transform: scale(0.97);
+  }
+
+  /* Status pill: tiny uppercase, escalation by fill, always labelled */
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 20px;
+    padding: 0 8px;
+    border-radius: var(--r-pill);
+    font-family: var(--font-text);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    background: var(--surface-2);
+    color: var(--ink-2);
+    border: 1px solid var(--line);
+  }
+  .pill::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--ink-4);
+    flex-shrink: 0;
+  }
+  .pill--plain::before {
+    display: none;
+  }
+  .pill--attention {
+    background: var(--accent-tint);
+    color: var(--accent-ink);
+    border-color: var(--accent-line);
+  }
+  .pill--attention::before {
+    background: var(--accent);
+  }
+  .pill--alert {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+  .pill--alert::before {
+    background: #fff;
+  }
+  .pill--good {
+    background: var(--good-tint);
+    color: var(--good-ink);
+    border-color: var(--good-line);
+  }
+  .pill--good::before {
+    background: var(--good);
+  }
+  .pill--strong {
+    background: var(--ink);
+    color: var(--surface);
+    border-color: var(--ink);
+  }
+  .pill--strong::before {
+    background: var(--surface);
+  }
+
+  /* Notes: text with a hairline rule, not coloured boxes */
+  .note {
+    font-size: var(--fs-sm);
+    line-height: 1.6;
+    color: var(--ink-3);
+    padding-left: var(--s-3);
+    border-left: 2px solid var(--line-2);
+    max-width: 92ch;
+  }
+  .note--accent {
+    border-left-color: var(--accent);
+    color: var(--ink-2);
+  }
+  .note .label {
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  /* Tables: small uppercase heads, hairline rows, tabular figures */
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: var(--fs-sm);
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+  .data-table th {
+    text-align: left;
+    padding: 10px var(--s-4) 10px 0;
+    font-size: var(--fs-2xs);
+    font-weight: 600;
+    letter-spacing: var(--tracking-label);
+    text-transform: uppercase;
+    color: var(--ink-3);
+    border-bottom: 1px solid var(--line-2);
+    white-space: nowrap;
+    vertical-align: bottom;
+  }
+  .data-table td {
+    padding: 10px var(--s-4) 10px 0;
+    border-bottom: 1px solid var(--line);
+    color: var(--ink-2);
+    vertical-align: middle;
+  }
+  .data-table th:first-child,
+  .data-table td:first-child {
+    padding-left: var(--s-2);
+  }
+  .data-table tbody tr:last-child td {
+    border-bottom: none;
+  }
+  .data-table tbody tr:hover td {
+    background: var(--surface-2);
+  }
+  .data-table td.strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  /* Framed pipeline figure (PNG) */
+  .fig {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--s-2);
+  }
+  .fig img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--line);
+    border-radius: var(--r-md);
+    background: #fff;
+  }
+  .fig figcaption,
+  .fig-cap {
+    font-size: var(--fs-xs);
+    line-height: 1.55;
+    color: var(--ink-3);
+    max-width: 110ch;
+  }
+
+  /* Wide tables scroll inside their card instead of widening the page */
+  .table-scroll {
+    overflow-x: auto;
+    min-width: 0;
+  }
+
+  .empty {
+    padding: var(--s-4) 0;
+    color: var(--ink-3);
+    font-size: var(--fs-sm);
+  }
+}
+
+/* ==========================================================================
+   ApexCharts chrome (unlayered + extra specificity: beats the CSS that
+   ApexCharts injects at runtime)
+   ========================================================================== */
+/* A chart always takes its container's width and never pushes the layout wider. */
+.vue-apexcharts {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: clip;
+}
+.apexcharts-canvas .apexcharts-tooltip.apexcharts-theme-light {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  box-shadow: var(--shadow-2);
+  color: var(--ink);
+  font-family: var(--font-text);
+}
+.apexcharts-canvas .apexcharts-xaxistooltip {
+  display: none;
+}
+.apexcharts-canvas text {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tooltip chip content (built by chipTooltip in useChartDefaults) */
+.chip {
+  padding: 8px 12px;
+  min-width: 120px;
+  font-family: var(--font-text);
+}
+.chip-head {
+  font-size: var(--fs-2xs);
+  color: var(--ink-3);
+  margin-bottom: 4px;
+  white-space: nowrap;
+}
+.chip-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  white-space: nowrap;
+  line-height: 1.5;
+}
+.chip-key {
+  width: 10px;
+  height: 2px;
+  border-radius: 1px;
+  flex-shrink: 0;
+  align-self: center;
+}
+.chip-key.dash {
+  background: repeating-linear-gradient(90deg, currentColor 0 4px, transparent 4px 7px) !important;
+}
+.chip-val {
+  font-size: var(--fs-sm);
+  font-weight: 700;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.chip-name {
+  font-size: var(--fs-xs);
+  color: var(--ink-3);
+}
+.chip-foot {
+  margin-top: 4px;
+  padding-top: 4px;
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-2xs);
+  color: var(--accent-ink);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   Motion: opacity and transform only, switched off by prefers-reduced-motion
+   ========================================================================== */
+/* v-reveal: hidden until scrolled into view, then fades up once (class removed afterwards) */
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+}
+.reveal.in {
+  opacity: 1;
+  transform: none;
+}
+.reveal {
+  transition:
+    opacity var(--dur-slow) var(--ease) var(--reveal-delay, 0ms),
+    transform var(--dur-slow) var(--ease) var(--reveal-delay, 0ms) !important;
+}
+
+/* Interactive card: lifts a little on hover and presses on click */
+.lift {
+  transition:
+    transform var(--dur-fast) var(--ease),
+    border-color var(--dur-fast) var(--ease);
+}
+@media (hover: hover) {
+  .lift:hover {
+    transform: translateY(-2px);
+    border-color: var(--ink-4);
+  }
+}
+.lift:active {
+  transform: translateY(0) scale(0.995);
+}
+
+/* Route change: old page fades out, new page fades in with a slight rise */
+.page-enter-active {
+  transition:
+    opacity var(--dur-base) var(--ease),
+    transform var(--dur-base) var(--ease);
+}
+.page-leave-active {
+  transition: opacity var(--dur-fast) ease-in;
+}
+.page-enter-from {
+  opacity: 0;
+  transform: translateY(8px);
+}
+.page-leave-to {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}

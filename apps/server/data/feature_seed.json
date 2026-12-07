@@ -1,0 +1,23 @@
+{
+  "oil": {
+    "last_date": "2026-09-01",
+    "last_price": 114.1590909090909,
+    "last_shock_prob": 0.0089717439247644,
+    "features_complete": false,
+    "last_complete_features_date": "2025-09-01"
+  },
+  "wheat": {
+    "last_date": "2026-09-01",
+    "last_price": 278.6,
+    "last_shock_prob": 0.9620446808982784,
+    "features_complete": false,
+    "last_complete_features_date": "2025-09-01"
+  },
+  "gas": {
+    "last_date": "2026-09-01",
+    "last_price": 25.42,
+    "last_shock_prob": 0.7340355375119701,
+    "features_complete": false,
+    "last_complete_features_date": "2025-09-01"
+  }
+}

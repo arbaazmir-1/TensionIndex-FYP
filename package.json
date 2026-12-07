@@ -1,0 +1,15 @@
+{
+  "name": "tensionindex",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k -n api,server,web -c blue,yellow,green \"conda run --no-capture-output -n tensionindex uvicorn main:app --reload --port 8000 --app-dir apps/api\" \"pnpm --filter server start\" \"pnpm --filter web dev\"",
+    "setup": "conda env update -n tensionindex -f environment.yml --prune && pnpm install",
+    "pipeline": "conda run --no-capture-output -n tensionindex python -m tensionindex run --stage all",
+    "serve-data": "conda run --no-capture-output -n tensionindex python -m tensionindex run --stage serve_data",
+    "notebook": "conda run --no-capture-output -n tensionindex jupyter lab notebook/tensionindex.ipynb",
+    "test": "conda run --no-capture-output -n tensionindex python -m pytest"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.3"
+  }
+}

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tensionindex"
+version = "0.4.0"
+description = "TensionIndex: commodity price shock pipeline (data, forecasting, causality, GTI, classifiers, exports)"
+requires-python = ">=3.11"
+dependencies = []  # runtime deps are pinned in environment.yml
+
+[project.scripts]
+tensionindex = "tensionindex.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q -m 'not realdata' -p no:cacheprovider"
+markers = [
+    "realdata: needs data/raw and the pipeline outputs (model bundles, serving files)",
+    "slow: takes more than ~30 seconds",
+]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning"]

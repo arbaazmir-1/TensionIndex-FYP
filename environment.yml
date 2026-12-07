@@ -1,0 +1,40 @@
+name: tensionindex
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+    # pinned to the versions that produced the current results and model bundles
+    - pandas==3.0.3
+    - numpy==2.4.6
+    - scipy==1.17.1
+    - scikit-learn==1.9.0
+    - xgboost==3.2.0
+    - lightgbm==4.6.0
+    - catboost==1.2.10
+    - optuna==4.9.0
+    - shap==0.51.0
+    - imbalanced-learn==0.14.2
+    - statsmodels==0.14.6
+    - arch==8.0.0
+    - matplotlib==3.11.0
+    - seaborn==0.13.2
+    - joblib==1.5.3
+    - pyarrow==24.0.0
+    - openpyxl==3.1.5
+    - xlrd==2.0.2
+    - requests==2.34.2
+    # dashboard API
+    - fastapi==0.137.2
+    - uvicorn==0.49.0
+    # notebook
+    - jupyterlab==4.6.0
+    - notebook==7.6.0
+    - nbconvert==7.17.1
+    - ipykernel==7.3.0
+    # tests
+    - pytest==9.1.1
+    - pytest-cov==7.1.0
+    # the pipeline package itself (src/tensionindex)
+    - -e .
